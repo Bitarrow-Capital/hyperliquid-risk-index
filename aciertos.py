@@ -42,7 +42,12 @@ FLUJOS = {'deposit': +1, 'withdraw': -1,
           'liquidation': 0, 'vaultleadercommission': 0,
           # prestar o pedir prestado no mueve el patrimonio: lo prestado sigue
           # en el saldo (campo 'supplied') y la deuda aparece como saldo negativo
-          'borrowlend': 0}
+          'borrowlend': 0,
+          # reparto de una boveda a sus depositantes: entra capital, no es PnL
+          'vaultdistribution': +1,
+          # pago por prioridad de transaccion (subasta de gas): sale capital
+          # hacia un servicio, no es resultado de operar
+          'gossipprioritygasauction': -1}
 DIRIGIDOS = ('send', 'spottransfer', 'subaccounttransfer')
 
 

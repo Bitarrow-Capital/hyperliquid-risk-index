@@ -58,6 +58,7 @@ PATRIMONIO_MIN = 100.0
 #       tomaba como "100% seguro". Ahora se estima y se marca.
 # La funcion puntuar() NO cambia: se corrigen sus ENTRADAS. Por eso la
 # calibracion historica (TASA_HISTORICA) sigue valiendo.
+HILOS = 6
 METODOLOGIA = "2.1"
 METODOLOGIA_DESDE = "2026-09-24"
 ESTABLES = {"USDC", "USDT0", "USDH", "USDE", "USDT", "FEUSD", "USDHL"}
@@ -66,7 +67,30 @@ COBERTURA = 0.50         # credito maximo a un libro cubierto al estimar liquida
 MODOS_UNIFICADOS = ("unifiedAccount", "portfolioMargin")
 MODOS_SEPARADOS = ("disabled", "default")
 
+# Limite publico de Hyperliquid: 1200 de peso por minuto por IP. Las consultas
+# de estado pesan 2; casi todas las demas, 20. Con varios hilos hay que
+# repartir el presupuesto: se usa 1000/min para dejar margen.
+import threading
+PESO = {"clearinghouseState": 2, "spotClearinghouseState": 2, "allMids": 2, "l2Book": 2}
+_PRESUPUESTO = {"lock": threading.Lock(), "t": time.time(), "usado": 0.0}
+PESO_POR_MINUTO = 1000
+
+def _esperar_peso(tipo):
+    w = PESO.get(tipo, 20)
+    while True:
+        with _PRESUPUESTO["lock"]:
+            ahora = time.time()
+            # se recarga de forma continua: 1000 por minuto
+            _PRESUPUESTO["usado"] = max(0.0, _PRESUPUESTO["usado"] - (ahora - _PRESUPUESTO["t"]) * PESO_POR_MINUTO / 60)
+            _PRESUPUESTO["t"] = ahora
+            if _PRESUPUESTO["usado"] + w <= PESO_POR_MINUTO / 6:   # rafaga max: 10 s de presupuesto
+                _PRESUPUESTO["usado"] += w
+                return
+        time.sleep(0.05)
+
+
 def post(payload, reintentos=3):
+    _esperar_peso(payload.get("type", ""))
     for i in range(reintentos):
         try:
             req = urllib.request.Request(API, data=json.dumps(payload).encode(),
@@ -106,6 +130,38 @@ def moneda_de(token, m):
     return token
 
 
+# El modo de cuenta casi nunca cambia y su consulta pesa 10 veces mas que las
+# de saldo. Se guarda por wallet y se refresca cada DIAS_MODO dias. Solo se
+# consulta si la cuenta tiene saldo spot: sin spot el modo no cambia nada.
+DIAS_MODO = 7
+_MODOS = {"lock": threading.Lock(), "d": None}
+
+def _modos():
+    if _MODOS["d"] is None:
+        try:
+            _MODOS["d"] = json.load(open("modos_cuenta.json"))
+        except Exception:
+            _MODOS["d"] = {}
+    return _MODOS["d"]
+
+def guardar_modos():
+    if _MODOS["d"] is not None:
+        json.dump(_MODOS["d"], open("modos_cuenta.json", "w"))
+
+def modo_de(wallet):
+    d = _modos(); hoy = time.time()
+    c = d.get(wallet)
+    if c and hoy - c[1] < DIAS_MODO * 86400:
+        return c[0]
+    try:
+        modo = post({"type": "userAbstraction", "user": wallet})
+    except Exception:
+        return "desconocido"
+    with _MODOS["lock"]:
+        d[wallet] = (modo, hoy)
+    return modo
+
+
 def patrimonio_cuenta(wallet, st=None, m=None):
     """LA definicion de patrimonio. scorer.py y aciertos.py la IMPORTAN: si cada
     uno tuviera la suya, la verificacion compararia manzanas con peras (paso:
@@ -116,13 +172,13 @@ def patrimonio_cuenta(wallet, st=None, m=None):
     m = m or mercado.cargar()
     st = st or post({"type": "clearinghouseState", "user": wallet})
     av = float(st.get("marginSummary", {}).get("accountValue", 0) or 0)
-    try:
-        modo = post({"type": "userAbstraction", "user": wallet})
-    except Exception:
-        modo = "desconocido"
     usdc = estables = deuda = 0.0; spot = []; sin_precio = 0
     px = precios_spot()
-    for b in post({"type": "spotClearinghouseState", "user": wallet}).get("balances", []):
+    saldos = [b for b in post({"type": "spotClearinghouseState", "user": wallet}).get("balances", [])
+              if float(b.get("total") or 0) != 0]
+    # sin saldo spot el modo no altera nada: total = perp = accountValue
+    modo = modo_de(wallet) if saldos else "sin_spot"
+    for b in saldos:
         c, tot = b.get("coin"), float(b.get("total") or 0)
         if tot == 0:
             continue
@@ -143,6 +199,9 @@ def patrimonio_cuenta(wallet, st=None, m=None):
     elif modo in MODOS_SEPARADOS:
         perp = av                      # accountValue YA incluye el PnL flotante
         total = av + usdc + estables + sum(v for _, v in spot)
+    elif modo == "sin_spot":
+        perp = av
+        total = av
     else:
         perp = max(usdc, av)
         total = perp + estables + sum(v for _, v in spot)
@@ -174,6 +233,10 @@ class Calificacion:
     spot_valor: float = 0.0
     liq_estimada: bool = False
     metodologia: str = METODOLOGIA
+    # posiciones perp: moneda, lado (L/S), valor, precio de marca, precio de
+    # liquidacion (None si HL no lo reporta), aislada, apalancamiento.
+    # No entran al puntaje: alimentan el mapa de liquidaciones (mapa.py).
+    posiciones: list = field(default_factory=list)
 
 
 
@@ -282,12 +345,18 @@ def calificar(wallet: str, m=None) -> Calificacion | None:
     n_aisladas = 0
     nulas, mm_cruzado, bruto_cruzado, neto_cruzado = 0, 0.0, 0.0, 0.0
     banderas_liq = []
+    detalle = []
     for a in pos:
         p = a["position"]
         szi = float(p["szi"])
         pv = float(p["positionValue"])
         if pv <= 0:
             continue
+        _lq = float(p.get("liquidationPx") or 0)
+        detalle.append([p["coin"], "L" if szi > 0 else "S", round(pv, 2),
+                        round(pv / abs(szi), 6) if szi else None, round(_lq, 6) if _lq > 0 else None,
+                        str((p.get("leverage") or {}).get("type", "")).lower() == "isolated",
+                        (p.get("leverage") or {}).get("value")])
         firmadas.append((p["coin"], pv if szi > 0 else -pv))
         bruto += pv
         mayor = max(mayor, pv)
@@ -387,7 +456,8 @@ def calificar(wallet: str, m=None) -> Calificacion | None:
         kelly_ratio=round(kelly_ratio, 2), mu_supuesto=MU_SUPUESTO,
         puntos=pts, grado=_grado(pts), tasa_historica=tasa_historica(pts),
         banderas=banderas, modo_cuenta=pc["modo"], patrimonio_perp=round(patr_perp, 2),
-        spot_valor=round(sum(v for _, v in pc["spot"]), 2), liq_estimada=liq_estimada)
+        spot_valor=round(sum(v for _, v in pc["spot"]), 2), liq_estimada=liq_estimada,
+        posiciones=detalle)
 
 
 # ---------- universo ----------
@@ -504,11 +574,20 @@ if __name__ == "__main__":
     print(f"  {'wallet':<14}{'gr':>3}{'pts':>5}{'patrimonio':>14}"
           f"{'vol cta':>9}{'expo':>7}{'liq':>6}{'apuestas':>10}  bandera")
     res, vacias = [], 0
-    for w in objetivo:
+    from concurrent.futures import ThreadPoolExecutor
+    def _uno(w):
         try:
-            c = calificar(w, m)
-            time.sleep(0.1)
-            if not c or c.patrimonio < PATRIMONIO_MIN:
+            return w, calificar(w, m)
+        except Exception:
+            return w, "error"
+    with ThreadPoolExecutor(HILOS) as ex:
+        resultados = list(ex.map(_uno, objetivo))
+    guardar_modos()
+    errores = sum(1 for _, c in resultados if c == "error")
+    print(f"  errores de consulta: {errores}")
+    for w, c in resultados:
+        try:
+            if c == "error" or not c or c.patrimonio < PATRIMONIO_MIN:
                 vacias += 1
                 continue
             res.append(c)
