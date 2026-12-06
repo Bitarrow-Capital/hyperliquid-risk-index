@@ -1,0 +1,3034 @@
+{
+ "fecha": "2026-12-06T15:47:56.176364+00:00",
+ "fuente": "2026-12-06T15:47:54.473468+00:00",
+ "cuentas": 9396,
+ "paso": 0.025,
+ "rango": 0.3,
+ "monedas": {
+  "BTC": {
+   "precio": 46509.5,
+   "largo": 247030524,
+   "corto": 797392080,
+   "neto": -550361556,
+   "ratio_largo_corto": 0.31,
+   "cuentas": 2802,
+   "sin_precio_liquidacion": 52080735,
+   "liquidaciones_largos": {
+    "+0.000": 56944,
+    "-0.025": 944599,
+    "-0.050": 4370804,
+    "-0.075": 423570,
+    "-0.100": 1121996,
+    "-0.125": 3917061,
+    "-0.150": 3828603,
+    "-0.175": 30966860,
+    "-0.200": 1942523,
+    "-0.225": 9079046,
+    "-0.250": 11512719,
+    "-0.275": 12938479,
+    "-0.300": 4804508
+   },
+   "liquidaciones_cortos": {
+    "+0.000": 1062614,
+    "+0.025": 3082794,
+    "+0.050": 917521,
+    "+0.075": 1843038,
+    "+0.100": 1557065,
+    "+0.125": 9044843,
+    "+0.150": 26823782,
+    "+0.175": 109903884,
+    "+0.200": 8161309,
+    "+0.225": 93361895,
+    "+0.250": 13957824,
+    "+0.275": 16307240,
+    "+0.300": 3354040
+   }
+  },
+  "ETH": {
+   "precio": 1435.55,
+   "largo": 250400744,
+   "corto": 349010706,
+   "neto": -98609962,
+   "ratio_largo_corto": 0.717,
+   "cuentas": 1800,
+   "sin_precio_liquidacion": 22033425,
+   "liquidaciones_largos": {
+    "-0.025": 509358,
+    "-0.050": 14209,
+    "-0.075": 249237,
+    "-0.100": 775120,
+    "-0.125": 468281,
+    "-0.150": 487480,
+    "-0.175": 50236707,
+    "-0.200": 46137346,
+    "-0.225": 15901594,
+    "-0.250": 17339103,
+    "-0.275": 1312825,
+    "-0.300": 5077
+   },
+   "liquidaciones_cortos": {
+    "+0.000": 7776,
+    "+0.025": 47692,
+    "+0.050": 48523,
+    "+0.075": 366266,
+    "+0.100": 43385,
+    "+0.125": 14026,
+    "+0.150": 6906084,
+    "+0.175": 13401,
+    "+0.200": 58136594,
+    "+0.225": 7200915,
+    "+0.250": 13338002,
+    "+0.275": 7948136
+   }
+  },
+  "HYPE": {
+   "precio": 61.3405,
+   "largo": 138773894,
+   "corto": 273097615,
+   "neto": -134323721,
+   "ratio_largo_corto": 0.508,
+   "cuentas": 1968,
+   "sin_precio_liquidacion": 41562355,
+   "liquidaciones_largos": {
+    "-0.025": 76616,
+    "-0.050": 646380,
+    "-0.075": 807246,
+    "-0.100": 4915518,
+    "-0.125": 547627,
+    "-0.150": 6114554,
+    "-0.175": 1006925,
+    "-0.200": 2158006,
+    "-0.225": 1404352,
+    "-0.250": 285161,
+    "-0.275": 1057938,
+    "-0.300": 453486
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 411,
+    "+0.050": 71866,
+    "+0.075": 61044,
+    "+0.100": 28515,
+    "+0.125": 114246,
+    "+0.150": 2983,
+    "+0.175": 3939,
+    "+0.200": 254764,
+    "+0.225": 75572,
+    "+0.250": 1813,
+    "+0.275": 2909871,
+    "+0.300": 19704432
+   }
+  },
+  "ZEC": {
+   "precio": 825.0,
+   "largo": 62727364,
+   "corto": 77794366,
+   "neto": -15067002,
+   "ratio_largo_corto": 0.806,
+   "cuentas": 1175,
+   "sin_precio_liquidacion": 36032689,
+   "liquidaciones_largos": {
+    "-0.025": 4384,
+    "-0.050": 304478,
+    "-0.075": 20826,
+    "-0.100": 432785,
+    "-0.125": 163913,
+    "-0.150": 280654,
+    "-0.175": 2926392,
+    "-0.200": 415584,
+    "-0.225": 44905,
+    "-0.250": 95906,
+    "-0.275": 105180,
+    "-0.300": 3353782
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 12641,
+    "+0.075": 72400,
+    "+0.100": 170620,
+    "+0.125": 30490,
+    "+0.150": 141513,
+    "+0.175": 273276,
+    "+0.200": 59791,
+    "+0.225": 3003,
+    "+0.250": 136576,
+    "+0.275": 139380,
+    "+0.300": 5951
+   }
+  },
+  "SOL": {
+   "precio": 61.6415,
+   "largo": 30898302,
+   "corto": 100906894,
+   "neto": -70008592,
+   "ratio_largo_corto": 0.306,
+   "cuentas": 1319,
+   "sin_precio_liquidacion": 18836749,
+   "liquidaciones_largos": {
+    "-0.025": 33404,
+    "-0.050": 1330795,
+    "-0.075": 8862,
+    "-0.100": 29130,
+    "-0.125": 11099,
+    "-0.150": 4416077,
+    "-0.175": 1046378,
+    "-0.200": 219173,
+    "-0.225": 55836,
+    "-0.250": 174646,
+    "-0.275": 46348,
+    "-0.300": 150779
+   },
+   "liquidaciones_cortos": {
+    "+0.000": 2830,
+    "+0.025": 475983,
+    "+0.050": 24117,
+    "+0.075": 48817,
+    "+0.100": 14927,
+    "+0.125": 49681,
+    "+0.150": 166295,
+    "+0.175": 1996926,
+    "+0.200": 152088,
+    "+0.225": 14967077,
+    "+0.250": 2899,
+    "+0.275": 53,
+    "+0.300": 472
+   }
+  },
+  "NEAR": {
+   "precio": 2.9765,
+   "largo": 21182524,
+   "corto": 33823584,
+   "neto": -12641060,
+   "ratio_largo_corto": 0.626,
+   "cuentas": 908,
+   "sin_precio_liquidacion": 17596844,
+   "liquidaciones_largos": {
+    "-0.050": 13126,
+    "-0.075": 26181,
+    "-0.100": 26975,
+    "-0.125": 15199,
+    "-0.150": 38296,
+    "-0.175": 15434,
+    "-0.200": 108307,
+    "-0.225": 92784,
+    "-0.250": 56522,
+    "-0.275": 292,
+    "-0.300": 24575
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 574,
+    "+0.050": 27250,
+    "+0.125": 849,
+    "+0.150": 4109,
+    "+0.175": 48,
+    "+0.200": 576,
+    "+0.250": 10,
+    "+0.275": 4802
+   }
+  },
+  "LIT": {
+   "precio": 2.1225,
+   "largo": 17874926,
+   "corto": 16873278,
+   "neto": 1001648,
+   "ratio_largo_corto": 1.059,
+   "cuentas": 560,
+   "sin_precio_liquidacion": 15430923,
+   "liquidaciones_largos": {
+    "-0.075": 534,
+    "-0.100": 6447,
+    "-0.125": 5876,
+    "-0.150": 1948,
+    "-0.175": 31362,
+    "-0.200": 24186,
+    "-0.225": 1529,
+    "-0.250": 3066,
+    "-0.275": 138031
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 500,
+    "+0.125": 3379,
+    "+0.150": 3009,
+    "+0.175": 607,
+    "+0.200": 2,
+    "+0.225": 3134,
+    "+0.250": 339,
+    "+0.275": 114
+   }
+  },
+  "VVV": {
+   "precio": 23.583,
+   "largo": 9742910,
+   "corto": 23069031,
+   "neto": -13326122,
+   "ratio_largo_corto": 0.422,
+   "cuentas": 523,
+   "sin_precio_liquidacion": 7711442,
+   "liquidaciones_largos": {
+    "-0.150": 2694,
+    "-0.175": 9142,
+    "-0.200": 8846,
+    "-0.225": 55726,
+    "-0.250": 654,
+    "-0.275": 749
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 92314,
+    "+0.125": 42,
+    "+0.150": 3100,
+    "+0.250": 173214
+   }
+  },
+  "XRP": {
+   "precio": 0.778975,
+   "largo": 14221953,
+   "corto": 14845589,
+   "neto": -623636,
+   "ratio_largo_corto": 0.958,
+   "cuentas": 831,
+   "sin_precio_liquidacion": 12529481,
+   "liquidaciones_largos": {
+    "-0.025": 53313,
+    "-0.050": 41894,
+    "-0.075": 202706,
+    "-0.100": 128662,
+    "-0.125": 97601,
+    "-0.150": 4075,
+    "-0.175": 28386,
+    "-0.200": 10958,
+    "-0.225": 11864,
+    "-0.250": 17578,
+    "-0.275": 2578,
+    "-0.300": 17310
+   },
+   "liquidaciones_cortos": {
+    "+0.000": 508,
+    "+0.025": 18297,
+    "+0.050": 108298,
+    "+0.075": 12295,
+    "+0.100": 17002,
+    "+0.125": 92,
+    "+0.150": 97,
+    "+0.175": 1695,
+    "+0.200": 459,
+    "+0.225": 20936,
+    "+0.250": 154,
+    "+0.275": 919
+   }
+  },
+  "XMR": {
+   "precio": 297.925,
+   "largo": 10637569,
+   "corto": 11099816,
+   "neto": -462247,
+   "ratio_largo_corto": 0.958,
+   "cuentas": 561,
+   "sin_precio_liquidacion": 6944238,
+   "liquidaciones_largos": {
+    "-0.100": 592,
+    "-0.125": 4104,
+    "-0.150": 1901,
+    "-0.175": 1837,
+    "-0.200": 1019,
+    "-0.225": 1523786,
+    "-0.250": 3871,
+    "-0.275": 94309
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 1276,
+    "+0.075": 264,
+    "+0.100": 62,
+    "+0.125": 2365,
+    "+0.150": 94755,
+    "+0.175": 2674,
+    "+0.200": 4007,
+    "+0.250": 79337,
+    "+0.275": 27000
+   }
+  },
+  "PUMP": {
+   "precio": 0.002334,
+   "largo": 4981929,
+   "corto": 13423888,
+   "neto": -8441958,
+   "ratio_largo_corto": 0.371,
+   "cuentas": 632,
+   "sin_precio_liquidacion": 4019700,
+   "liquidaciones_largos": {
+    "-0.050": 13758,
+    "-0.075": 11446,
+    "-0.100": 1981,
+    "-0.125": 7750,
+    "-0.150": 3677,
+    "-0.175": 11642,
+    "-0.200": 5038,
+    "-0.225": 24232,
+    "-0.250": 3092,
+    "-0.275": 40123,
+    "-0.300": 12481
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 221,
+    "+0.125": 81,
+    "+0.200": 2833,
+    "+0.225": 255,
+    "+0.250": 21316,
+    "+0.300": 17812
+   }
+  },
+  "MON": {
+   "precio": 0.007635,
+   "largo": 8474491,
+   "corto": 7032758,
+   "neto": 1441733,
+   "ratio_largo_corto": 1.205,
+   "cuentas": 376,
+   "sin_precio_liquidacion": 8412014,
+   "liquidaciones_largos": {
+    "-0.100": 147,
+    "-0.125": 3777,
+    "-0.175": 1682,
+    "-0.200": 2707,
+    "-0.250": 253,
+    "-0.275": 270,
+    "-0.300": 100
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 433,
+    "+0.100": 378,
+    "+0.150": 45,
+    "+0.200": 10031
+   }
+  },
+  "WLD": {
+   "precio": 0.20741,
+   "largo": 6284678,
+   "corto": 8125386,
+   "neto": -1840709,
+   "ratio_largo_corto": 0.773,
+   "cuentas": 466,
+   "sin_precio_liquidacion": 6071679,
+   "liquidaciones_largos": {
+    "-0.050": 16447,
+    "-0.075": 929,
+    "-0.100": 1698,
+    "-0.150": 26,
+    "-0.175": 2203,
+    "-0.200": 759,
+    "-0.225": 672,
+    "-0.275": 1473,
+    "-0.300": 2479
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 1858,
+    "+0.100": 80,
+    "+0.125": 115,
+    "+0.200": 471
+   }
+  },
+  "ENA": {
+   "precio": 0.093907,
+   "largo": 4867620,
+   "corto": 8641743,
+   "neto": -3774123,
+   "ratio_largo_corto": 0.563,
+   "cuentas": 590,
+   "sin_precio_liquidacion": 4127219,
+   "liquidaciones_largos": {
+    "-0.075": 4546,
+    "-0.100": 2722,
+    "-0.125": 26809,
+    "-0.150": 3267,
+    "-0.175": 962,
+    "-0.200": 2743,
+    "-0.225": 2476,
+    "-0.250": 8538,
+    "-0.275": 1544,
+    "-0.300": 5907
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 2729,
+    "+0.075": 7520,
+    "+0.125": 181,
+    "+0.175": 332,
+    "+0.250": 255
+   }
+  },
+  "DOGE": {
+   "precio": 0.049448,
+   "largo": 6864797,
+   "corto": 6479690,
+   "neto": 385107,
+   "ratio_largo_corto": 1.059,
+   "cuentas": 595,
+   "sin_precio_liquidacion": 5800446,
+   "liquidaciones_largos": {
+    "-0.050": 22,
+    "-0.075": 17624,
+    "-0.100": 177,
+    "-0.125": 19115,
+    "-0.150": 3839,
+    "-0.175": 600871,
+    "-0.200": 11201,
+    "-0.225": 89606,
+    "-0.250": 5165,
+    "-0.275": 183,
+    "-0.300": 18592
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 1294,
+    "+0.100": 158,
+    "+0.125": 284,
+    "+0.150": 519,
+    "+0.175": 169,
+    "+0.275": 2809
+   }
+  },
+  "PAXG": {
+   "precio": 3763.15,
+   "largo": 5981724,
+   "corto": 6653651,
+   "neto": -671927,
+   "ratio_largo_corto": 0.899,
+   "cuentas": 277,
+   "sin_precio_liquidacion": 3775550,
+   "liquidaciones_largos": {
+    "-0.050": 4218,
+    "-0.075": 226,
+    "-0.125": 1159,
+    "-0.250": 79274,
+    "-0.275": 33862
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 56,
+    "+0.100": 23,
+    "+0.125": 1818857,
+    "+0.250": 41
+   }
+  },
+  "AAVE": {
+   "precio": 83.7725,
+   "largo": 5588765,
+   "corto": 6925534,
+   "neto": -1336769,
+   "ratio_largo_corto": 0.807,
+   "cuentas": 545,
+   "sin_precio_liquidacion": 2751454,
+   "liquidaciones_largos": {
+    "-0.050": 3323,
+    "-0.075": 2062,
+    "-0.100": 4739,
+    "-0.125": 11,
+    "-0.150": 10239,
+    "-0.175": 307,
+    "-0.225": 39860,
+    "-0.250": 143,
+    "-0.275": 10944,
+    "-0.300": 99827
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 1204,
+    "+0.050": 1075,
+    "+0.125": 97,
+    "+0.150": 2386,
+    "+0.200": 572,
+    "+0.250": 440,
+    "+0.275": 35,
+    "+0.300": 72
+   }
+  },
+  "BNB": {
+   "precio": 457.275,
+   "largo": 6793409,
+   "corto": 5658444,
+   "neto": 1134965,
+   "ratio_largo_corto": 1.201,
+   "cuentas": 600,
+   "sin_precio_liquidacion": 6376210,
+   "liquidaciones_largos": {
+    "-0.050": 255,
+    "-0.075": 5560,
+    "-0.100": 1004,
+    "-0.125": 63,
+    "-0.150": 8200,
+    "-0.175": 2589,
+    "-0.200": 639,
+    "-0.225": 103,
+    "-0.250": 634,
+    "-0.275": 2858,
+    "-0.300": 312
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 55,
+    "+0.100": 7239,
+    "+0.125": 33,
+    "+0.150": 119,
+    "+0.175": 683,
+    "+0.200": 165,
+    "+0.250": 901,
+    "+0.275": 110866
+   }
+  },
+  "ADA": {
+   "precio": 0.129945,
+   "largo": 7075765,
+   "corto": 4497540,
+   "neto": 2578225,
+   "ratio_largo_corto": 1.573,
+   "cuentas": 505,
+   "sin_precio_liquidacion": 5735679,
+   "liquidaciones_largos": {
+    "-0.100": 98,
+    "-0.125": 153,
+    "-0.150": 275,
+    "-0.175": 895,
+    "-0.200": 1058
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 4608,
+    "+0.050": 5196,
+    "+0.125": 5382,
+    "+0.150": 2263,
+    "+0.200": 8188,
+    "+0.275": 2662
+   }
+  },
+  "STRK": {
+   "precio": 0.06625,
+   "largo": 4860616,
+   "corto": 5888030,
+   "neto": -1027414,
+   "ratio_largo_corto": 0.826,
+   "cuentas": 524,
+   "sin_precio_liquidacion": 3699159,
+   "liquidaciones_largos": {
+    "-0.050": 2043,
+    "-0.075": 3845,
+    "-0.100": 72,
+    "-0.125": 10617,
+    "-0.150": 7082,
+    "-0.200": 4267,
+    "-0.225": 4046,
+    "-0.250": 181,
+    "-0.275": 12774,
+    "-0.300": 2213
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 84,
+    "+0.100": 309,
+    "+0.125": 5142,
+    "+0.150": 5015,
+    "+0.175": 768,
+    "+0.200": 32500,
+    "+0.275": 738
+   }
+  },
+  "ZRO": {
+   "precio": 0.71471,
+   "largo": 3076786,
+   "corto": 7282281,
+   "neto": -4205495,
+   "ratio_largo_corto": 0.423,
+   "cuentas": 457,
+   "sin_precio_liquidacion": 2273868,
+   "liquidaciones_largos": {
+    "-0.100": 1441,
+    "-0.225": 153,
+    "-0.250": 31,
+    "-0.275": 516,
+    "-0.300": 156
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 1334,
+    "+0.100": 134,
+    "+0.125": 166,
+    "+0.150": 137,
+    "+0.200": 682,
+    "+0.275": 44
+   }
+  },
+  "SUI": {
+   "precio": 0.59934,
+   "largo": 5157646,
+   "corto": 3327927,
+   "neto": 1829719,
+   "ratio_largo_corto": 1.55,
+   "cuentas": 580,
+   "sin_precio_liquidacion": 5037735,
+   "liquidaciones_largos": {
+    "-0.050": 418,
+    "-0.075": 5567,
+    "-0.150": 5875,
+    "-0.175": 319,
+    "-0.200": 2648,
+    "-0.225": 826,
+    "-0.250": 1551,
+    "-0.275": 10305
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 948,
+    "+0.050": 111886,
+    "+0.075": 1911,
+    "+0.125": 135,
+    "+0.175": 258,
+    "+0.200": 177,
+    "+0.225": 408,
+    "+0.250": 5366,
+    "+0.275": 184
+   }
+  },
+  "LINK": {
+   "precio": 7.62755,
+   "largo": 2910669,
+   "corto": 5401029,
+   "neto": -2490360,
+   "ratio_largo_corto": 0.539,
+   "cuentas": 597,
+   "sin_precio_liquidacion": 1989722,
+   "liquidaciones_largos": {
+    "-0.075": 3161,
+    "-0.100": 144506,
+    "-0.125": 4568,
+    "-0.150": 15127,
+    "-0.175": 104,
+    "-0.200": 6075,
+    "-0.225": 1500,
+    "-0.250": 14750,
+    "-0.275": 795
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 2250,
+    "+0.050": 11878,
+    "+0.125": 100,
+    "+0.150": 144,
+    "+0.175": 307,
+    "+0.250": 147,
+    "+0.275": 22
+   }
+  },
+  "XPL": {
+   "precio": 0.026638,
+   "largo": 2265769,
+   "corto": 5248032,
+   "neto": -2982263,
+   "ratio_largo_corto": 0.432,
+   "cuentas": 448,
+   "sin_precio_liquidacion": 1838444,
+   "liquidaciones_largos": {
+    "-0.075": 11597,
+    "-0.125": 1174,
+    "-0.150": 17522,
+    "-0.175": 6553,
+    "-0.200": 89472,
+    "-0.250": 1596,
+    "-0.300": 5116
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 16,
+    "+0.050": 498,
+    "+0.150": 188,
+    "+0.175": 9115,
+    "+0.300": 13
+   }
+  },
+  "kPEPE": {
+   "precio": 0.003532,
+   "largo": 4082188,
+   "corto": 3364308,
+   "neto": 717881,
+   "ratio_largo_corto": 1.213,
+   "cuentas": 436,
+   "sin_precio_liquidacion": 3818887,
+   "liquidaciones_largos": {
+    "-0.050": 54,
+    "-0.075": 2832,
+    "-0.100": 45,
+    "-0.125": 5720,
+    "-0.150": 1714,
+    "-0.175": 263,
+    "-0.225": 4452,
+    "-0.275": 159358
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 121449,
+    "+0.050": 4461,
+    "+0.075": 113,
+    "+0.125": 253,
+    "+0.200": 7,
+    "+0.225": 322,
+    "+0.250": 171
+   }
+  },
+  "TAO": {
+   "precio": 156.265,
+   "largo": 2934879,
+   "corto": 3910867,
+   "neto": -975989,
+   "ratio_largo_corto": 0.75,
+   "cuentas": 459,
+   "sin_precio_liquidacion": 1835045,
+   "liquidaciones_largos": {
+    "-0.125": 1444,
+    "-0.175": 964,
+    "-0.200": 19277,
+    "-0.225": 4685,
+    "-0.250": 3569,
+    "-0.275": 14564,
+    "-0.300": 769
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 1773,
+    "+0.250": 64,
+    "+0.275": 971
+   }
+  },
+  "UNI": {
+   "precio": 4.0349,
+   "largo": 3132493,
+   "corto": 3691883,
+   "neto": -559390,
+   "ratio_largo_corto": 0.848,
+   "cuentas": 550,
+   "sin_precio_liquidacion": 2470747,
+   "liquidaciones_largos": {
+    "-0.050": 9582,
+    "-0.100": 532854,
+    "-0.175": 56060,
+    "-0.200": 880,
+    "-0.225": 5470,
+    "-0.250": 4230,
+    "-0.275": 2081,
+    "-0.300": 513
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 256,
+    "+0.050": 1946,
+    "+0.125": 82,
+    "+0.200": 229
+   }
+  },
+  "MEGA": {
+   "precio": 0.039176,
+   "largo": 2954271,
+   "corto": 3036321,
+   "neto": -82050,
+   "ratio_largo_corto": 0.973,
+   "cuentas": 203,
+   "sin_precio_liquidacion": 2952928,
+   "liquidaciones_largos": {
+    "-0.200": 19,
+    "-0.225": 58,
+    "-0.275": 872
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 449,
+    "+0.125": 155,
+    "+0.300": 30
+   }
+  },
+  "ASTER": {
+   "precio": 0.39613,
+   "largo": 2297813,
+   "corto": 3347134,
+   "neto": -1049321,
+   "ratio_largo_corto": 0.687,
+   "cuentas": 304,
+   "sin_precio_liquidacion": 2286278,
+   "liquidaciones_largos": {
+    "-0.125": 2191,
+    "-0.225": 236
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 436,
+    "+0.125": 72,
+    "+0.150": 15694,
+    "+0.200": 1994
+   }
+  },
+  "TRUMP": {
+   "precio": 0.76803,
+   "largo": 3371120,
+   "corto": 1808952,
+   "neto": 1562168,
+   "ratio_largo_corto": 1.864,
+   "cuentas": 369,
+   "sin_precio_liquidacion": 3319781,
+   "liquidaciones_largos": {
+    "-0.075": 8159,
+    "-0.100": 766,
+    "-0.175": 59,
+    "-0.200": 6461,
+    "-0.225": 452,
+    "-0.250": 373
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 150,
+    "+0.050": 513,
+    "+0.100": 62,
+    "+0.150": 161896,
+    "+0.250": 313,
+    "+0.275": 643
+   }
+  },
+  "LTC": {
+   "precio": 33.7375,
+   "largo": 2321875,
+   "corto": 2827911,
+   "neto": -506036,
+   "ratio_largo_corto": 0.821,
+   "cuentas": 408,
+   "sin_precio_liquidacion": 2235123,
+   "liquidaciones_largos": {
+    "-0.050": 815,
+    "-0.075": 67451,
+    "-0.100": 52,
+    "-0.125": 543,
+    "-0.150": 1197,
+    "-0.175": 25,
+    "-0.250": 687
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 1485,
+    "+0.050": 68,
+    "+0.125": 10,
+    "+0.200": 77,
+    "+0.275": 155
+   }
+  },
+  "GRAM": {
+   "precio": 0.80203,
+   "largo": 2085373,
+   "corto": 3040103,
+   "neto": -954730,
+   "ratio_largo_corto": 0.686,
+   "cuentas": 272,
+   "sin_precio_liquidacion": 1940143,
+   "liquidaciones_largos": {
+    "-0.100": 68,
+    "-0.250": 15
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 128,
+    "+0.175": 64
+   }
+  },
+  "FARTCOIN": {
+   "precio": 0.06019,
+   "largo": 2631380,
+   "corto": 2183493,
+   "neto": 447887,
+   "ratio_largo_corto": 1.205,
+   "cuentas": 339,
+   "sin_precio_liquidacion": 1199648,
+   "liquidaciones_largos": {
+    "-0.075": 97,
+    "-0.175": 15876,
+    "-0.200": 38,
+    "-0.250": 113678,
+    "-0.275": 1306,
+    "-0.300": 165
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 2779,
+    "+0.075": 103,
+    "+0.225": 83,
+    "+0.275": 1036
+   }
+  },
+  "AVAX": {
+   "precio": 5.7031,
+   "largo": 2140981,
+   "corto": 2644038,
+   "neto": -503057,
+   "ratio_largo_corto": 0.81,
+   "cuentas": 498,
+   "sin_precio_liquidacion": 2058463,
+   "liquidaciones_largos": {
+    "-0.075": 795,
+    "-0.100": 16,
+    "-0.125": 3084,
+    "-0.150": 726,
+    "-0.175": 27,
+    "-0.225": 2322,
+    "-0.250": 1713,
+    "-0.275": 4546
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 56,
+    "+0.050": 2422,
+    "+0.150": 904,
+    "+0.200": 468,
+    "+0.250": 347
+   }
+  },
+  "JUP": {
+   "precio": 0.21269,
+   "largo": 2348487,
+   "corto": 2084804,
+   "neto": 263683,
+   "ratio_largo_corto": 1.126,
+   "cuentas": 349,
+   "sin_precio_liquidacion": 2283298,
+   "liquidaciones_largos": {
+    "-0.075": 8261,
+    "-0.100": 457,
+    "-0.175": 15,
+    "-0.225": 352,
+    "-0.250": 347
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 121,
+    "+0.150": 89
+   }
+  },
+  "ARB": {
+   "precio": 0.11365,
+   "largo": 2259549,
+   "corto": 2087530,
+   "neto": 172019,
+   "ratio_largo_corto": 1.082,
+   "cuentas": 399,
+   "sin_precio_liquidacion": 1488339,
+   "liquidaciones_largos": {
+    "-0.025": 1471,
+    "-0.050": 445,
+    "-0.150": 101,
+    "-0.200": 578900,
+    "-0.225": 173,
+    "-0.275": 4240
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 2961,
+    "+0.075": 5090,
+    "+0.125": 255,
+    "+0.300": 337
+   }
+  },
+  "CASHCAT": {
+   "precio": 0.048645,
+   "largo": 1524673,
+   "corto": 2734153,
+   "neto": -1209480,
+   "ratio_largo_corto": 0.558,
+   "cuentas": 235,
+   "sin_precio_liquidacion": 1274345,
+   "liquidaciones_largos": {
+    "-0.200": 2752,
+    "-0.225": 374,
+    "-0.250": 2213,
+    "-0.300": 116
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 350,
+    "+0.075": 494,
+    "+0.100": 397,
+    "+0.125": 46,
+    "+0.175": 6,
+    "+0.200": 2057,
+    "+0.225": 20,
+    "+0.250": 862,
+    "+0.275": 61603
+   }
+  },
+  "WLFI": {
+   "precio": 0.007614,
+   "largo": 2242571,
+   "corto": 1877590,
+   "neto": 364981,
+   "ratio_largo_corto": 1.194,
+   "cuentas": 345,
+   "sin_precio_liquidacion": 2215461,
+   "liquidaciones_largos": {
+    "-0.100": 185,
+    "-0.125": 1751,
+    "-0.200": 1656,
+    "-0.250": 11030,
+    "-0.275": 179,
+    "-0.300": 1084
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 9495,
+    "+0.150": 61
+   }
+  },
+  "ETHFI": {
+   "precio": 0.37612,
+   "largo": 1060564,
+   "corto": 2880802,
+   "neto": -1820238,
+   "ratio_largo_corto": 0.368,
+   "cuentas": 282,
+   "sin_precio_liquidacion": 491404,
+   "liquidaciones_largos": {
+    "-0.250": 751,
+    "-0.275": 1148
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 766,
+    "+0.100": 8,
+    "+0.125": 80,
+    "+0.175": 1454
+   }
+  },
+  "TRX": {
+   "precio": 0.262725,
+   "largo": 2498887,
+   "corto": 1394136,
+   "neto": 1104751,
+   "ratio_largo_corto": 1.792,
+   "cuentas": 345,
+   "sin_precio_liquidacion": 2491986,
+   "liquidaciones_largos": {
+    "-0.050": 361,
+    "-0.075": 395,
+    "-0.125": 3562,
+    "-0.150": 64,
+    "-0.275": 77
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 35,
+    "+0.225": 1364,
+    "+0.250": 202,
+    "+0.275": 805
+   }
+  },
+  "GRASS": {
+   "precio": 0.25344,
+   "largo": 1223663,
+   "corto": 1978726,
+   "neto": -755063,
+   "ratio_largo_corto": 0.618,
+   "cuentas": 260,
+   "sin_precio_liquidacion": 1221158,
+   "liquidaciones_largos": {
+    "-0.225": 705,
+    "-0.250": 0
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 49
+   }
+  },
+  "LDO": {
+   "precio": 0.20185,
+   "largo": 1224399,
+   "corto": 1669028,
+   "neto": -444630,
+   "ratio_largo_corto": 0.734,
+   "cuentas": 207,
+   "sin_precio_liquidacion": 1223663,
+   "liquidaciones_largos": {
+    "-0.175": 11,
+    "-0.200": 299
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 100
+   }
+  },
+  "AERO": {
+   "precio": 0.326925,
+   "largo": 1568083,
+   "corto": 1231927,
+   "neto": 336156,
+   "ratio_largo_corto": 1.273,
+   "cuentas": 290,
+   "sin_precio_liquidacion": 1434402,
+   "liquidaciones_largos": {
+    "-0.200": 4237,
+    "-0.225": 526,
+    "-0.250": 536,
+    "-0.275": 1549,
+    "-0.300": 2312
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 96,
+    "+0.150": 3183
+   }
+  },
+  "PONS": {
+   "precio": 0.093062,
+   "largo": 1161023,
+   "corto": 1418760,
+   "neto": -257737,
+   "ratio_largo_corto": 0.818,
+   "cuentas": 279,
+   "sin_precio_liquidacion": 1090135,
+   "liquidaciones_largos": {
+    "-0.200": 1561,
+    "-0.275": 844,
+    "-0.300": 817
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 65,
+    "+0.150": 158,
+    "+0.225": 11
+   }
+  },
+  "SKY": {
+   "precio": 0.045411,
+   "largo": 768582,
+   "corto": 1797430,
+   "neto": -1028848,
+   "ratio_largo_corto": 0.428,
+   "cuentas": 206,
+   "sin_precio_liquidacion": 765209,
+   "liquidaciones_largos": {
+    "-0.200": 1654,
+    "-0.250": 458,
+    "-0.300": 372
+   },
+   "liquidaciones_cortos": {
+    "+0.000": 94,
+    "+0.150": 90
+   }
+  },
+  "HBAR": {
+   "precio": 0.051316,
+   "largo": 934211,
+   "corto": 1614711,
+   "neto": -680500,
+   "ratio_largo_corto": 0.579,
+   "cuentas": 279,
+   "sin_precio_liquidacion": 799771,
+   "liquidaciones_largos": {
+    "-0.125": 1034,
+    "-0.150": 727,
+    "-0.175": 8590,
+    "-0.250": 643,
+    "-0.275": 4660
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 176,
+    "+0.150": 69,
+    "+0.300": 33
+   }
+  },
+  "ONDO": {
+   "precio": 0.23402,
+   "largo": 1065595,
+   "corto": 1475728,
+   "neto": -410133,
+   "ratio_largo_corto": 0.722,
+   "cuentas": 404,
+   "sin_precio_liquidacion": 827511,
+   "liquidaciones_largos": {
+    "-0.100": 683,
+    "-0.175": 5004,
+    "-0.200": 32697,
+    "-0.225": 782,
+    "-0.250": 182651,
+    "-0.275": 846,
+    "-0.300": 494
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 1244,
+    "+0.050": 573,
+    "+0.150": 81,
+    "+0.250": 113
+   }
+  },
+  "ALGO": {
+   "precio": 0.128885,
+   "largo": 1135357,
+   "corto": 1156190,
+   "neto": -20834,
+   "ratio_largo_corto": 0.982,
+   "cuentas": 354,
+   "sin_precio_liquidacion": 924896,
+   "liquidaciones_largos": {
+    "-0.125": 875,
+    "-0.150": 26066,
+    "-0.175": 18327,
+    "-0.200": 8390,
+    "-0.300": 766
+   },
+   "liquidaciones_cortos": {
+    "+0.000": 13,
+    "+0.025": 23,
+    "+0.100": 285,
+    "+0.125": 136,
+    "+0.150": 90,
+    "+0.175": 6033,
+    "+0.200": 23899,
+    "+0.225": 21336,
+    "+0.250": 2198
+   }
+  },
+  "CRV": {
+   "precio": 0.12968,
+   "largo": 1252787,
+   "corto": 991913,
+   "neto": 260874,
+   "ratio_largo_corto": 1.263,
+   "cuentas": 340,
+   "sin_precio_liquidacion": 1219653,
+   "liquidaciones_largos": {
+    "-0.050": 9980,
+    "-0.100": 699,
+    "-0.175": 4603,
+    "-0.275": 38,
+    "-0.300": 1290
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 148,
+    "+0.200": 78
+   }
+  },
+  "PURR": {
+   "precio": 0.061042,
+   "largo": 825931,
+   "corto": 1417643,
+   "neto": -591712,
+   "ratio_largo_corto": 0.583,
+   "cuentas": 180,
+   "sin_precio_liquidacion": 824054,
+   "liquidaciones_largos": {
+    "-0.200": 11,
+    "-0.225": 490,
+    "-0.275": 215
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 94,
+    "+0.175": 380
+   }
+  },
+  "TIA": {
+   "precio": 0.25535,
+   "largo": 985986,
+   "corto": 1184510,
+   "neto": -198524,
+   "ratio_largo_corto": 0.832,
+   "cuentas": 206,
+   "sin_precio_liquidacion": 985856,
+   "liquidaciones_largos": {
+    "-0.200": 88
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 102
+   }
+  },
+  "XLM": {
+   "precio": 0.11982,
+   "largo": 1542466,
+   "corto": 618261,
+   "neto": 924205,
+   "ratio_largo_corto": 2.495,
+   "cuentas": 309,
+   "sin_precio_liquidacion": 1514135,
+   "liquidaciones_largos": {
+    "-0.125": 52,
+    "-0.150": 15347,
+    "-0.250": 1112,
+    "-0.275": 2220
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 207,
+    "+0.075": 76,
+    "+0.125": 12,
+    "+0.275": 28
+   }
+  },
+  "POL": {
+   "precio": 0.062315,
+   "largo": 1034236,
+   "corto": 1122014,
+   "neto": -87777,
+   "ratio_largo_corto": 0.922,
+   "cuentas": 226,
+   "sin_precio_liquidacion": 1033583,
+   "liquidaciones_largos": {
+    "-0.200": 282,
+    "-0.250": 334
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 82,
+    "+0.200": 812,
+    "+0.225": 1
+   }
+  },
+  "SAGA": {
+   "precio": 0.01182,
+   "largo": 1097747,
+   "corto": 947222,
+   "neto": 150525,
+   "ratio_largo_corto": 1.159,
+   "cuentas": 118,
+   "sin_precio_liquidacion": 1097747,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {}
+  },
+  "DOT": {
+   "precio": 0.53283,
+   "largo": 1454895,
+   "corto": 527188,
+   "neto": 927708,
+   "ratio_largo_corto": 2.76,
+   "cuentas": 332,
+   "sin_precio_liquidacion": 1448381,
+   "liquidaciones_largos": {
+    "-0.050": 2298,
+    "-0.150": 367,
+    "-0.200": 197,
+    "-0.225": 795,
+    "-0.275": 1046
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 561,
+    "+0.125": 84,
+    "+0.200": 804
+   }
+  },
+  "SYRUP": {
+   "precio": 0.063773,
+   "largo": 749800,
+   "corto": 1163884,
+   "neto": -414084,
+   "ratio_largo_corto": 0.644,
+   "cuentas": 165,
+   "sin_precio_liquidacion": 749442,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.025": 82
+   }
+  },
+  "ATOM": {
+   "precio": 1.0264,
+   "largo": 990294,
+   "corto": 868858,
+   "neto": 121436,
+   "ratio_largo_corto": 1.14,
+   "cuentas": 211,
+   "sin_precio_liquidacion": 986977,
+   "liquidaciones_largos": {
+    "-0.150": 979,
+    "-0.175": 1074,
+    "-0.200": 252,
+    "-0.225": 351,
+    "-0.275": 292
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 97,
+    "+0.250": 33
+   }
+  },
+  "HMSTR": {
+   "precio": 9.5e-05,
+   "largo": 900441,
+   "corto": 893398,
+   "neto": 7043,
+   "ratio_largo_corto": 1.008,
+   "cuentas": 106,
+   "sin_precio_liquidacion": 900441,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 80
+   }
+  },
+  "RUNE": {
+   "precio": 0.45001,
+   "largo": 707760,
+   "corto": 1081628,
+   "neto": -373868,
+   "ratio_largo_corto": 0.654,
+   "cuentas": 180,
+   "sin_precio_liquidacion": 707160,
+   "liquidaciones_largos": {
+    "-0.200": 8,
+    "-0.225": 431
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 85
+   }
+  },
+  "PENDLE": {
+   "precio": 0.991335,
+   "largo": 1171085,
+   "corto": 613377,
+   "neto": 557708,
+   "ratio_largo_corto": 1.909,
+   "cuentas": 209,
+   "sin_precio_liquidacion": 1159083,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.000": 108,
+    "+0.075": 124
+   }
+  },
+  "CC": {
+   "precio": 0.072719,
+   "largo": 1086361,
+   "corto": 679111,
+   "neto": 407250,
+   "ratio_largo_corto": 1.6,
+   "cuentas": 184,
+   "sin_precio_liquidacion": 1003970,
+   "liquidaciones_largos": {
+    "-0.200": 588,
+    "-0.225": 3922,
+    "-0.275": 4090,
+    "-0.300": 627
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 128,
+    "+0.275": 129
+   }
+  },
+  "RESOLV": {
+   "precio": 0.010182,
+   "largo": 899972,
+   "corto": 857396,
+   "neto": 42577,
+   "ratio_largo_corto": 1.05,
+   "cuentas": 96,
+   "sin_precio_liquidacion": 899961,
+   "liquidaciones_largos": {
+    "-0.300": 12
+   },
+   "liquidaciones_cortos": {}
+  },
+  "XTEN": {
+   "precio": 0.101295,
+   "largo": 562617,
+   "corto": 1149339,
+   "neto": -586722,
+   "ratio_largo_corto": 0.49,
+   "cuentas": 129,
+   "sin_precio_liquidacion": 43764,
+   "liquidaciones_largos": {
+    "-0.175": 49,
+    "-0.200": 156218,
+    "-0.225": 55146,
+    "-0.250": 693,
+    "-0.275": 9107
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 102,
+    "+0.075": 57,
+    "+0.100": 4159,
+    "+0.150": 13
+   }
+  },
+  "BCH": {
+   "precio": 178.37,
+   "largo": 928336,
+   "corto": 661315,
+   "neto": 267021,
+   "ratio_largo_corto": 1.404,
+   "cuentas": 275,
+   "sin_precio_liquidacion": 872997,
+   "liquidaciones_largos": {
+    "-0.075": 15,
+    "-0.125": 1730,
+    "-0.225": 50,
+    "-0.300": 41477
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 1719,
+    "+0.100": 100,
+    "+0.275": 22
+   }
+  },
+  "WIF": {
+   "precio": 0.12701,
+   "largo": 873999,
+   "corto": 708007,
+   "neto": 165992,
+   "ratio_largo_corto": 1.234,
+   "cuentas": 218,
+   "sin_precio_liquidacion": 873311,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.025": 123,
+    "+0.125": 34
+   }
+  },
+  "CHIP": {
+   "precio": 0.019751,
+   "largo": 703637,
+   "corto": 655649,
+   "neto": 47987,
+   "ratio_largo_corto": 1.073,
+   "cuentas": 209,
+   "sin_precio_liquidacion": 668495,
+   "liquidaciones_largos": {
+    "-0.200": 100,
+    "-0.225": 1733,
+    "-0.250": 173,
+    "-0.275": 30788
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 417,
+    "+0.125": 575,
+    "+0.150": 35
+   }
+  },
+  "USELESS": {
+   "precio": 0.081197,
+   "largo": 480658,
+   "corto": 827008,
+   "neto": -346349,
+   "ratio_largo_corto": 0.581,
+   "cuentas": 195,
+   "sin_precio_liquidacion": 444419,
+   "liquidaciones_largos": {
+    "-0.200": 538,
+    "-0.225": 450,
+    "-0.250": 324,
+    "-0.275": 516
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 33,
+    "+0.150": 200,
+    "+0.175": 208,
+    "+0.300": 23
+   }
+  },
+  "MORPHO": {
+   "precio": 1.25915,
+   "largo": 649516,
+   "corto": 625212,
+   "neto": 24304,
+   "ratio_largo_corto": 1.039,
+   "cuentas": 219,
+   "sin_precio_liquidacion": 627487,
+   "liquidaciones_largos": {
+    "-0.100": 75,
+    "-0.125": 1807
+   },
+   "liquidaciones_cortos": {
+    "+0.175": 47,
+    "+0.225": 710
+   }
+  },
+  "FIL": {
+   "precio": 0.40959,
+   "largo": 794916,
+   "corto": 467405,
+   "neto": 327510,
+   "ratio_largo_corto": 1.701,
+   "cuentas": 256,
+   "sin_precio_liquidacion": 789578,
+   "liquidaciones_largos": {
+    "-0.225": 123,
+    "-0.275": 68
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 81
+   }
+  },
+  "kBONK": {
+   "precio": 0.001882,
+   "largo": 496702,
+   "corto": 764834,
+   "neto": -268133,
+   "ratio_largo_corto": 0.649,
+   "cuentas": 188,
+   "sin_precio_liquidacion": 470030,
+   "liquidaciones_largos": {
+    "-0.050": 55,
+    "-0.100": 192,
+    "-0.225": 526
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 100,
+    "+0.175": 379
+   }
+  },
+  "kSHIB": {
+   "precio": 0.003228,
+   "largo": 876163,
+   "corto": 354269,
+   "neto": 521894,
+   "ratio_largo_corto": 2.473,
+   "cuentas": 193,
+   "sin_precio_liquidacion": 864891,
+   "liquidaciones_largos": {
+    "-0.175": 766,
+    "-0.200": 70,
+    "-0.250": 502,
+    "-0.275": 74
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 99,
+    "+0.250": 467
+   }
+  },
+  "PENGU": {
+   "precio": 0.003556,
+   "largo": 530887,
+   "corto": 670178,
+   "neto": -139291,
+   "ratio_largo_corto": 0.792,
+   "cuentas": 251,
+   "sin_precio_liquidacion": 485798,
+   "liquidaciones_largos": {
+    "-0.100": 66,
+    "-0.125": 216,
+    "-0.150": 52,
+    "-0.175": 12,
+    "-0.200": 3822,
+    "-0.225": 6899,
+    "-0.250": 28413,
+    "-0.300": 4186
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 412,
+    "+0.100": 98
+   }
+  },
+  "APT": {
+   "precio": 0.3716,
+   "largo": 502868,
+   "corto": 639428,
+   "neto": -136560,
+   "ratio_largo_corto": 0.786,
+   "cuentas": 262,
+   "sin_precio_liquidacion": 489168,
+   "liquidaciones_largos": {
+    "-0.075": 15,
+    "-0.100": 71,
+    "-0.150": 190,
+    "-0.225": 132,
+    "-0.250": 1387
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 520,
+    "+0.050": 124,
+    "+0.125": 253,
+    "+0.200": 47
+   }
+  },
+  "PYTH": {
+   "precio": 0.042477,
+   "largo": 620066,
+   "corto": 437164,
+   "neto": 182901,
+   "ratio_largo_corto": 1.418,
+   "cuentas": 166,
+   "sin_precio_liquidacion": 337698,
+   "liquidaciones_largos": {
+    "-0.100": 55,
+    "-0.250": 382
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 118
+   }
+  },
+  "OP": {
+   "precio": 0.06715,
+   "largo": 451546,
+   "corto": 552026,
+   "neto": -100480,
+   "ratio_largo_corto": 0.818,
+   "cuentas": 217,
+   "sin_precio_liquidacion": 449147,
+   "liquidaciones_largos": {
+    "-0.225": 285
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 101,
+    "+0.075": 15,
+    "+0.125": 505
+   }
+  },
+  "MEME": {
+   "precio": 0.000422,
+   "largo": 370639,
+   "corto": 613906,
+   "neto": -243267,
+   "ratio_largo_corto": 0.604,
+   "cuentas": 168,
+   "sin_precio_liquidacion": 370237,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 64,
+    "+0.125": 13537,
+    "+0.300": 1495
+   }
+  },
+  "INJ": {
+   "precio": 5.4209,
+   "largo": 431100,
+   "corto": 490380,
+   "neto": -59281,
+   "ratio_largo_corto": 0.879,
+   "cuentas": 286,
+   "sin_precio_liquidacion": 415283,
+   "liquidaciones_largos": {
+    "-0.125": 1432,
+    "-0.200": 291,
+    "-0.250": 2540,
+    "-0.275": 981
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 1908,
+    "+0.075": 5000,
+    "+0.150": 49,
+    "+0.225": 1948
+   }
+  },
+  "STBL": {
+   "precio": 0.014458,
+   "largo": 454941,
+   "corto": 413767,
+   "neto": 41174,
+   "ratio_largo_corto": 1.1,
+   "cuentas": 130,
+   "sin_precio_liquidacion": 454518,
+   "liquidaciones_largos": {
+    "-0.200": 329
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 69
+   }
+  },
+  "FET": {
+   "precio": 0.097235,
+   "largo": 327117,
+   "corto": 496120,
+   "neto": -169003,
+   "ratio_largo_corto": 0.659,
+   "cuentas": 245,
+   "sin_precio_liquidacion": 308412,
+   "liquidaciones_largos": {
+    "-0.100": 12881,
+    "-0.275": 1794,
+    "-0.300": 234
+   },
+   "liquidaciones_cortos": {
+    "+0.150": 78
+   }
+  },
+  "GOAT": {
+   "precio": 0.01,
+   "largo": 421114,
+   "corto": 389829,
+   "neto": 31286,
+   "ratio_largo_corto": 1.08,
+   "cuentas": 131,
+   "sin_precio_liquidacion": 421001,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.125": 35,
+    "+0.275": 24
+   }
+  },
+  "MET": {
+   "precio": 0.15243,
+   "largo": 498584,
+   "corto": 302774,
+   "neto": 195810,
+   "ratio_largo_corto": 1.647,
+   "cuentas": 162,
+   "sin_precio_liquidacion": 495927,
+   "liquidaciones_largos": {
+    "-0.175": 1059,
+    "-0.200": 471,
+    "-0.250": 264
+   },
+   "liquidaciones_cortos": {
+    "+0.150": 34,
+    "+0.175": 159,
+    "+0.200": 112
+   }
+  },
+  "SPX": {
+   "precio": 0.2507,
+   "largo": 484124,
+   "corto": 304295,
+   "neto": 179828,
+   "ratio_largo_corto": 1.591,
+   "cuentas": 167,
+   "sin_precio_liquidacion": 476203,
+   "liquidaciones_largos": {
+    "-0.200": 163,
+    "-0.225": 512,
+    "-0.275": 563,
+    "-0.300": 471
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 102,
+    "+0.175": 39,
+    "+0.200": 46
+   }
+  },
+  "RENDER": {
+   "precio": 1.0676,
+   "largo": 407377,
+   "corto": 376278,
+   "neto": 31099,
+   "ratio_largo_corto": 1.083,
+   "cuentas": 196,
+   "sin_precio_liquidacion": 389312,
+   "liquidaciones_largos": {
+    "-0.125": 1060,
+    "-0.150": 3845,
+    "-0.175": 2981,
+    "-0.200": 352,
+    "-0.275": 352
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 80
+   }
+  },
+  "BERA": {
+   "precio": 0.06129,
+   "largo": 307796,
+   "corto": 466540,
+   "neto": -158745,
+   "ratio_largo_corto": 0.66,
+   "cuentas": 187,
+   "sin_precio_liquidacion": 307541,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.100": 50
+   }
+  },
+  "ICP": {
+   "precio": 1.6572,
+   "largo": 373792,
+   "corto": 400459,
+   "neto": -26667,
+   "ratio_largo_corto": 0.933,
+   "cuentas": 219,
+   "sin_precio_liquidacion": 368571,
+   "liquidaciones_largos": {
+    "-0.175": 140,
+    "-0.225": 106,
+    "-0.275": 929
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 104
+   }
+  },
+  "MNT": {
+   "precio": 0.27576,
+   "largo": 331884,
+   "corto": 437701,
+   "neto": -105818,
+   "ratio_largo_corto": 0.758,
+   "cuentas": 140,
+   "sin_precio_liquidacion": 318308,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.100": 53,
+    "+0.125": 72,
+    "+0.275": 50
+   }
+  },
+  "MINA": {
+   "precio": 0.039977,
+   "largo": 310165,
+   "corto": 430153,
+   "neto": -119988,
+   "ratio_largo_corto": 0.721,
+   "cuentas": 132,
+   "sin_precio_liquidacion": 309969,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.125": 33
+   }
+  },
+  "VIRTUAL": {
+   "precio": 0.27081,
+   "largo": 324765,
+   "corto": 405998,
+   "neto": -81233,
+   "ratio_largo_corto": 0.8,
+   "cuentas": 206,
+   "sin_precio_liquidacion": 323368,
+   "liquidaciones_largos": {
+    "-0.125": 543,
+    "-0.150": 52,
+    "-0.175": 98,
+    "-0.300": 25
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 98
+   }
+  },
+  "MELANIA": {
+   "precio": 0.0421,
+   "largo": 403960,
+   "corto": 302859,
+   "neto": 101101,
+   "ratio_largo_corto": 1.334,
+   "cuentas": 136,
+   "sin_precio_liquidacion": 403657,
+   "liquidaciones_largos": {
+    "-0.225": 12
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 81,
+    "+0.100": 707
+   }
+  },
+  "SEI": {
+   "precio": 0.0319,
+   "largo": 241710,
+   "corto": 456628,
+   "neto": -214918,
+   "ratio_largo_corto": 0.529,
+   "cuentas": 192,
+   "sin_precio_liquidacion": 234200,
+   "liquidaciones_largos": {
+    "-0.125": 2457,
+    "-0.175": 155
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 103
+   }
+  },
+  "JTO": {
+   "precio": 0.164145,
+   "largo": 188279,
+   "corto": 498605,
+   "neto": -310326,
+   "ratio_largo_corto": 0.378,
+   "cuentas": 190,
+   "sin_precio_liquidacion": 184819,
+   "liquidaciones_largos": {
+    "-0.175": 3127,
+    "-0.275": 268
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 80
+   }
+  },
+  "ETC": {
+   "precio": 4.5848,
+   "largo": 427294,
+   "corto": 249046,
+   "neto": 178248,
+   "ratio_largo_corto": 1.716,
+   "cuentas": 154,
+   "sin_precio_liquidacion": 424673,
+   "liquidaciones_largos": {
+    "-0.150": 1008,
+    "-0.175": 441,
+    "-0.250": 1065
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 84,
+    "+0.200": 727
+   }
+  },
+  "W": {
+   "precio": 0.00756,
+   "largo": 244462,
+   "corto": 401882,
+   "neto": -157420,
+   "ratio_largo_corto": 0.608,
+   "cuentas": 165,
+   "sin_precio_liquidacion": 243352,
+   "liquidaciones_largos": {
+    "-0.200": 636,
+    "-0.250": 40
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 102
+   }
+  },
+  "GRIFFAIN": {
+   "precio": 0.007716,
+   "largo": 348014,
+   "corto": 274120,
+   "neto": 73894,
+   "ratio_largo_corto": 1.27,
+   "cuentas": 124,
+   "sin_precio_liquidacion": 347961,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 69,
+    "+0.250": 538
+   }
+  },
+  "ZETA": {
+   "precio": 0.03059,
+   "largo": 329928,
+   "corto": 290521,
+   "neto": 39407,
+   "ratio_largo_corto": 1.136,
+   "cuentas": 158,
+   "sin_precio_liquidacion": 329796,
+   "liquidaciones_largos": {
+    "-0.300": 31
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 34,
+    "+0.150": 15,
+    "+0.175": 305
+   }
+  },
+  "CFX": {
+   "precio": 0.026209,
+   "largo": 286195,
+   "corto": 279050,
+   "neto": 7146,
+   "ratio_largo_corto": 1.026,
+   "cuentas": 118,
+   "sin_precio_liquidacion": 285841,
+   "liquidaciones_largos": {
+    "-0.250": 93
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 99
+   }
+  },
+  "EIGEN": {
+   "precio": 0.07,
+   "largo": 243348,
+   "corto": 318484,
+   "neto": -75136,
+   "ratio_largo_corto": 0.764,
+   "cuentas": 173,
+   "sin_precio_liquidacion": 237025,
+   "liquidaciones_largos": {
+    "-0.100": 181,
+    "-0.150": 233
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 98
+   }
+  },
+  "USUAL": {
+   "precio": 0.00996,
+   "largo": 48869,
+   "corto": 493844,
+   "neto": -444975,
+   "ratio_largo_corto": 0.099,
+   "cuentas": 110,
+   "sin_precio_liquidacion": 48324,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.075": 57
+   }
+  },
+  "APE": {
+   "precio": 0.03687,
+   "largo": 276391,
+   "corto": 250485,
+   "neto": 25906,
+   "ratio_largo_corto": 1.103,
+   "cuentas": 178,
+   "sin_precio_liquidacion": 262766,
+   "liquidaciones_largos": {
+    "-0.125": 28,
+    "-0.200": 12589
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 90
+   }
+  },
+  "COMP": {
+   "precio": 11.724,
+   "largo": 122512,
+   "corto": 385616,
+   "neto": -263104,
+   "ratio_largo_corto": 0.318,
+   "cuentas": 148,
+   "sin_precio_liquidacion": 121524,
+   "liquidaciones_largos": {
+    "-0.100": 181,
+    "-0.250": 184
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 20,
+    "+0.125": 46,
+    "+0.200": 55,
+    "+0.225": 0
+   }
+  },
+  "STX": {
+   "precio": 0.21042,
+   "largo": 206711,
+   "corto": 269295,
+   "neto": -62584,
+   "ratio_largo_corto": 0.768,
+   "cuentas": 149,
+   "sin_precio_liquidacion": 206031,
+   "liquidaciones_largos": {
+    "-0.200": 54
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 104,
+    "+0.100": 4170
+   }
+  },
+  "IOTA": {
+   "precio": 0.02834,
+   "largo": 212984,
+   "corto": 244117,
+   "neto": -31133,
+   "ratio_largo_corto": 0.872,
+   "cuentas": 116,
+   "sin_precio_liquidacion": 212063,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.075": 48
+   }
+  },
+  "ZK": {
+   "precio": 0.006026,
+   "largo": 199578,
+   "corto": 235296,
+   "neto": -35718,
+   "ratio_largo_corto": 0.848,
+   "cuentas": 171,
+   "sin_precio_liquidacion": 197307,
+   "liquidaciones_largos": {
+    "-0.100": 1584,
+    "-0.250": 44,
+    "-0.300": 330
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 151,
+    "+0.200": 34
+   }
+  },
+  "KAS": {
+   "precio": 0.024552,
+   "largo": 221144,
+   "corto": 202952,
+   "neto": 18192,
+   "ratio_largo_corto": 1.09,
+   "cuentas": 119,
+   "sin_precio_liquidacion": 216572,
+   "liquidaciones_largos": {
+    "-0.250": 2475,
+    "-0.275": 413
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 43,
+    "+0.125": 4869,
+    "+0.150": 4491
+   }
+  },
+  "MERL": {
+   "precio": 0.02679,
+   "largo": 179079,
+   "corto": 218073,
+   "neto": -38993,
+   "ratio_largo_corto": 0.821,
+   "cuentas": 134,
+   "sin_precio_liquidacion": 175315,
+   "liquidaciones_largos": {
+    "-0.225": 330,
+    "-0.250": 539,
+    "-0.275": 1349
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 48,
+    "+0.250": 15
+   }
+  },
+  "kLUNC": {
+   "precio": 0.038993,
+   "largo": 193160,
+   "corto": 197100,
+   "neto": -3940,
+   "ratio_largo_corto": 0.98,
+   "cuentas": 107,
+   "sin_precio_liquidacion": 191249,
+   "liquidaciones_largos": {
+    "-0.150": 283,
+    "-0.250": 1588
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 80
+   }
+  },
+  "IMX": {
+   "precio": 0.07878,
+   "largo": 183372,
+   "corto": 202220,
+   "neto": -18848,
+   "ratio_largo_corto": 0.907,
+   "cuentas": 129,
+   "sin_precio_liquidacion": 182377,
+   "liquidaciones_largos": {
+    "-0.125": 202,
+    "-0.200": 341
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 100,
+    "+0.200": 14
+   }
+  },
+  "STABLE": {
+   "precio": 0.016111,
+   "largo": 191844,
+   "corto": 188038,
+   "neto": 3806,
+   "ratio_largo_corto": 1.02,
+   "cuentas": 123,
+   "sin_precio_liquidacion": 190636,
+   "liquidaciones_largos": {
+    "-0.100": 297
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 41
+   }
+  },
+  "BIGTIME": {
+   "precio": 0.00413,
+   "largo": 185622,
+   "corto": 192484,
+   "neto": -6862,
+   "ratio_largo_corto": 0.964,
+   "cuentas": 126,
+   "sin_precio_liquidacion": 184588,
+   "liquidaciones_largos": {
+    "-0.200": 24,
+    "-0.225": 395
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 42,
+    "+0.150": 5403,
+    "+0.175": 46
+   }
+  },
+  "BIO": {
+   "precio": 0.011747,
+   "largo": 200271,
+   "corto": 175877,
+   "neto": 24394,
+   "ratio_largo_corto": 1.139,
+   "cuentas": 118,
+   "sin_precio_liquidacion": 199497,
+   "liquidaciones_largos": {
+    "-0.275": 734
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 80,
+    "+0.300": 21
+   }
+  },
+  "CELO": {
+   "precio": 0.048476,
+   "largo": 188017,
+   "corto": 186046,
+   "neto": 1971,
+   "ratio_largo_corto": 1.011,
+   "cuentas": 86,
+   "sin_precio_liquidacion": 188017,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.000": 83,
+    "+0.275": 16
+   }
+  },
+  "DYDX": {
+   "precio": 0.05479,
+   "largo": 86064,
+   "corto": 282000,
+   "neto": -195936,
+   "ratio_largo_corto": 0.305,
+   "cuentas": 119,
+   "sin_precio_liquidacion": 85895,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.100": 82
+   }
+  },
+  "ALT": {
+   "precio": 0.003608,
+   "largo": 179521,
+   "corto": 179771,
+   "neto": -251,
+   "ratio_largo_corto": 0.999,
+   "cuentas": 107,
+   "sin_precio_liquidacion": 179253,
+   "liquidaciones_largos": {
+    "-0.225": 268
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 82,
+    "+0.300": 18
+   }
+  },
+  "NIL": {
+   "precio": 0.033208,
+   "largo": 137478,
+   "corto": 213370,
+   "neto": -75892,
+   "ratio_largo_corto": 0.644,
+   "cuentas": 141,
+   "sin_precio_liquidacion": 136321,
+   "liquidaciones_largos": {
+    "-0.200": 31,
+    "-0.225": 531,
+    "-0.275": 565
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 98,
+    "+0.150": 46
+   }
+  },
+  "BLUR": {
+   "precio": 0.003246,
+   "largo": 171801,
+   "corto": 176675,
+   "neto": -4873,
+   "ratio_largo_corto": 0.972,
+   "cuentas": 147,
+   "sin_precio_liquidacion": 171568,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.075": 77
+   }
+  },
+  "ENS": {
+   "precio": 2.8575,
+   "largo": 225282,
+   "corto": 114034,
+   "neto": 111248,
+   "ratio_largo_corto": 1.976,
+   "cuentas": 122,
+   "sin_precio_liquidacion": 224521,
+   "liquidaciones_largos": {
+    "-0.150": 148
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 81,
+    "+0.225": 9
+   }
+  },
+  "2Z": {
+   "precio": 0.01291,
+   "largo": 179676,
+   "corto": 155218,
+   "neto": 24458,
+   "ratio_largo_corto": 1.158,
+   "cuentas": 139,
+   "sin_precio_liquidacion": 173248,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.000": 84
+   }
+  },
+  "AVNT": {
+   "precio": 0.049498,
+   "largo": 134146,
+   "corto": 194677,
+   "neto": -60532,
+   "ratio_largo_corto": 0.689,
+   "cuentas": 105,
+   "sin_precio_liquidacion": 133908,
+   "liquidaciones_largos": {
+    "-0.175": 238
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 101
+   }
+  },
+  "POPCAT": {
+   "precio": 0.024284,
+   "largo": 181546,
+   "corto": 141478,
+   "neto": 40068,
+   "ratio_largo_corto": 1.283,
+   "cuentas": 133,
+   "sin_precio_liquidacion": 179801,
+   "liquidaciones_largos": {
+    "-0.225": 103,
+    "-0.275": 509,
+    "-0.300": 1064
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 39,
+    "+0.300": 68
+   }
+  },
+  "LINEA": {
+   "precio": 0.001535,
+   "largo": 144222,
+   "corto": 166588,
+   "neto": -22366,
+   "ratio_largo_corto": 0.866,
+   "cuentas": 119,
+   "sin_precio_liquidacion": 85719,
+   "liquidaciones_largos": {
+    "-0.225": 141,
+    "-0.250": 422
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 69,
+    "+0.175": 118,
+    "+0.200": 71
+   }
+  },
+  "HEMI": {
+   "precio": 0.002374,
+   "largo": 149940,
+   "corto": 142908,
+   "neto": 7032,
+   "ratio_largo_corto": 1.049,
+   "cuentas": 109,
+   "sin_precio_liquidacion": 149427,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.025": 80
+   }
+  },
+  "GMX": {
+   "precio": 6.6437,
+   "largo": 50128,
+   "corto": 237035,
+   "neto": -186906,
+   "ratio_largo_corto": 0.211,
+   "cuentas": 108,
+   "sin_precio_liquidacion": 49727,
+   "liquidaciones_largos": {
+    "-0.250": 402
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 77
+   }
+  },
+  "AR": {
+   "precio": 1.9227,
+   "largo": 136137,
+   "corto": 146844,
+   "neto": -10707,
+   "ratio_largo_corto": 0.927,
+   "cuentas": 136,
+   "sin_precio_liquidacion": 132635,
+   "liquidaciones_largos": {
+    "-0.225": 505,
+    "-0.275": 155
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 100
+   }
+  },
+  "KAITO": {
+   "precio": 0.113655,
+   "largo": 132446,
+   "corto": 147298,
+   "neto": -14852,
+   "ratio_largo_corto": 0.899,
+   "cuentas": 164,
+   "sin_precio_liquidacion": 131674,
+   "liquidaciones_largos": {
+    "-0.125": 84,
+    "-0.175": 29
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 425,
+    "+0.150": 77
+   }
+  },
+  "0G": {
+   "precio": 0.077368,
+   "largo": 161653,
+   "corto": 112982,
+   "neto": 48671,
+   "ratio_largo_corto": 1.431,
+   "cuentas": 123,
+   "sin_precio_liquidacion": 161612,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 61,
+    "+0.200": 116
+   }
+  },
+  "CAKE": {
+   "precio": 1.3397,
+   "largo": 216681,
+   "corto": 53209,
+   "neto": 163473,
+   "ratio_largo_corto": 4.072,
+   "cuentas": 175,
+   "sin_precio_liquidacion": 214059,
+   "liquidaciones_largos": {
+    "-0.150": 46,
+    "-0.200": 378,
+    "-0.225": 175
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 83
+   }
+  },
+  "BSV": {
+   "precio": 13.6645,
+   "largo": 42053,
+   "corto": 223110,
+   "neto": -181057,
+   "ratio_largo_corto": 0.188,
+   "cuentas": 111,
+   "sin_precio_liquidacion": 41937,
+   "liquidaciones_largos": {
+    "-0.200": 73
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 47,
+    "+0.125": 12,
+    "+0.275": 57
+   }
+  },
+  "DASH": {
+   "precio": 29.368,
+   "largo": 167332,
+   "corto": 83356,
+   "neto": 83976,
+   "ratio_largo_corto": 2.007,
+   "cuentas": 165,
+   "sin_precio_liquidacion": 164867,
+   "liquidaciones_largos": {
+    "-0.150": 572,
+    "-0.175": 419,
+    "-0.200": 674,
+    "-0.250": 586,
+    "-0.275": 157
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 1206,
+    "+0.100": 1822,
+    "+0.150": 137
+   }
+  },
+  "kFLOKI": {
+   "precio": 0.014665,
+   "largo": 128345,
+   "corto": 109077,
+   "neto": 19268,
+   "ratio_largo_corto": 1.177,
+   "cuentas": 106,
+   "sin_precio_liquidacion": 128345,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.075": 82
+   }
+  },
+  "PNUT": {
+   "precio": 0.02322,
+   "largo": 123299,
+   "corto": 108322,
+   "neto": 14977,
+   "ratio_largo_corto": 1.138,
+   "cuentas": 124,
+   "sin_precio_liquidacion": 121742,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.000": 83
+   }
+  },
+  "ANIME": {
+   "precio": 0.001932,
+   "largo": 109761,
+   "corto": 112924,
+   "neto": -3163,
+   "ratio_largo_corto": 0.972,
+   "cuentas": 110,
+   "sin_precio_liquidacion": 108675,
+   "liquidaciones_largos": {
+    "-0.200": 683,
+    "-0.275": 403
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 100
+   }
+  },
+  "YGG": {
+   "precio": 0.01853,
+   "largo": 100036,
+   "corto": 114535,
+   "neto": -14499,
+   "ratio_largo_corto": 0.873,
+   "cuentas": 93,
+   "sin_precio_liquidacion": 99996,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.000": 82
+   }
+  },
+  "INIT": {
+   "precio": 0.11097,
+   "largo": 138880,
+   "corto": 65059,
+   "neto": 73822,
+   "ratio_largo_corto": 2.135,
+   "cuentas": 154,
+   "sin_precio_liquidacion": 138102,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 85,
+    "+0.200": 48,
+    "+0.275": 61
+   }
+  },
+  "GALA": {
+   "precio": 0.001235,
+   "largo": 112590,
+   "corto": 87551,
+   "neto": 25039,
+   "ratio_largo_corto": 1.286,
+   "cuentas": 114,
+   "sin_precio_liquidacion": 112546,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.100": 39,
+    "+0.125": 161
+   }
+  },
+  "APEX": {
+   "precio": 0.141365,
+   "largo": 109465,
+   "corto": 87067,
+   "neto": 22398,
+   "ratio_largo_corto": 1.257,
+   "cuentas": 63,
+   "sin_precio_liquidacion": 109408,
+   "liquidaciones_largos": {
+    "-0.250": 12
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 35
+   }
+  },
+  "ZORA": {
+   "precio": 0.003397,
+   "largo": 101243,
+   "corto": 92726,
+   "neto": 8518,
+   "ratio_largo_corto": 1.092,
+   "cuentas": 110,
+   "sin_precio_liquidacion": 101243,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.025": 82
+   }
+  },
+  "S": {
+   "precio": 0.025575,
+   "largo": 124488,
+   "corto": 69090,
+   "neto": 55398,
+   "ratio_largo_corto": 1.802,
+   "cuentas": 126,
+   "sin_precio_liquidacion": 124268,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 138
+   }
+  },
+  "SNX": {
+   "precio": 0.11602,
+   "largo": 109329,
+   "corto": 83345,
+   "neto": 25983,
+   "ratio_largo_corto": 1.312,
+   "cuentas": 100,
+   "sin_precio_liquidacion": 109268,
+   "liquidaciones_largos": {
+    "-0.225": 21
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 83
+   }
+  },
+  "IO": {
+   "precio": 0.07142,
+   "largo": 67917,
+   "corto": 119695,
+   "neto": -51778,
+   "ratio_largo_corto": 0.567,
+   "cuentas": 115,
+   "sin_precio_liquidacion": 67736,
+   "liquidaciones_largos": {
+    "-0.275": 56
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 82,
+    "+0.300": 10
+   }
+  },
+  "TRB": {
+   "precio": 11.4005,
+   "largo": 125701,
+   "corto": 49380,
+   "neto": 76321,
+   "ratio_largo_corto": 2.546,
+   "cuentas": 90,
+   "sin_precio_liquidacion": 125649,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.125": 35
+   }
+  },
+  "AZTEC": {
+   "precio": 0.006765,
+   "largo": 104504,
+   "corto": 65343,
+   "neto": 39161,
+   "ratio_largo_corto": 1.599,
+   "cuentas": 112,
+   "sin_precio_liquidacion": 103255,
+   "liquidaciones_largos": {
+    "-0.175": 14
+   },
+   "liquidaciones_cortos": {
+    "+0.225": 12
+   }
+  },
+  "SUSHI": {
+   "precio": 0.12237,
+   "largo": 71387,
+   "corto": 90051,
+   "neto": -18664,
+   "ratio_largo_corto": 0.793,
+   "cuentas": 105,
+   "sin_precio_liquidacion": 71349,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 96
+   }
+  },
+  "AXS": {
+   "precio": 0.52174,
+   "largo": 90001,
+   "corto": 64736,
+   "neto": 25265,
+   "ratio_largo_corto": 1.39,
+   "cuentas": 93,
+   "sin_precio_liquidacion": 89808,
+   "liquidaciones_largos": {
+    "-0.250": 25
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 102
+   }
+  },
+  "SAND": {
+   "precio": 0.028919,
+   "largo": 81723,
+   "corto": 70878,
+   "neto": 10845,
+   "ratio_largo_corto": 1.153,
+   "cuentas": 141,
+   "sin_precio_liquidacion": 80962,
+   "liquidaciones_largos": {
+    "-0.175": 257,
+    "-0.275": 505
+   },
+   "liquidaciones_cortos": {
+    "+0.075": 159
+   }
+  },
+  "MOODENG": {
+   "precio": 0.025562,
+   "largo": 107104,
+   "corto": 40140,
+   "neto": 66964,
+   "ratio_largo_corto": 2.668,
+   "cuentas": 103,
+   "sin_precio_liquidacion": 106821,
+   "liquidaciones_largos": {
+    "-0.300": 183
+   },
+   "liquidaciones_cortos": {
+    "+0.150": 16,
+    "+0.300": 56
+   }
+  },
+  "ME": {
+   "precio": 0.02735,
+   "largo": 81524,
+   "corto": 63800,
+   "neto": 17724,
+   "ratio_largo_corto": 1.278,
+   "cuentas": 105,
+   "sin_precio_liquidacion": 81524,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.000": 84
+   }
+  },
+  "SUPER": {
+   "precio": 0.096239,
+   "largo": 75826,
+   "corto": 67714,
+   "neto": 8112,
+   "ratio_largo_corto": 1.12,
+   "cuentas": 81,
+   "sin_precio_liquidacion": 75826,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.025": 81,
+    "+0.275": 20
+   }
+  },
+  "RSR": {
+   "precio": 0.001005,
+   "largo": 79899,
+   "corto": 58830,
+   "neto": 21069,
+   "ratio_largo_corto": 1.358,
+   "cuentas": 112,
+   "sin_precio_liquidacion": 79586,
+   "liquidaciones_largos": {
+    "-0.175": 265,
+    "-0.250": 48
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 63
+   }
+  },
+  "MOVE": {
+   "precio": 0.003756,
+   "largo": 89849,
+   "corto": 45587,
+   "neto": 44262,
+   "ratio_largo_corto": 1.971,
+   "cuentas": 109,
+   "sin_precio_liquidacion": 89490,
+   "liquidaciones_largos": {
+    "-0.300": 298
+   },
+   "liquidaciones_cortos": {
+    "+0.050": 77
+   }
+  },
+  "ACE": {
+   "precio": 0.0672,
+   "largo": 72768,
+   "corto": 54068,
+   "neto": 18700,
+   "ratio_largo_corto": 1.346,
+   "cuentas": 122,
+   "sin_precio_liquidacion": 71843,
+   "liquidaciones_largos": {
+    "-0.175": 189,
+    "-0.225": 84,
+    "-0.250": 166
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 80
+   }
+  },
+  "REZ": {
+   "precio": 0.002258,
+   "largo": 69734,
+   "corto": 48090,
+   "neto": 21644,
+   "ratio_largo_corto": 1.45,
+   "cuentas": 107,
+   "sin_precio_liquidacion": 69380,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 81
+   }
+  },
+  "XAI": {
+   "precio": 0.00437,
+   "largo": 68262,
+   "corto": 49126,
+   "neto": 19136,
+   "ratio_largo_corto": 1.39,
+   "cuentas": 97,
+   "sin_precio_liquidacion": 68221,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.050": 81,
+    "+0.275": 13
+   }
+  },
+  "BABY": {
+   "precio": 0.00599,
+   "largo": 47357,
+   "corto": 69515,
+   "neto": -22158,
+   "ratio_largo_corto": 0.681,
+   "cuentas": 105,
+   "sin_precio_liquidacion": 47308,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.075": 49
+   }
+  },
+  "GAS": {
+   "precio": 0.85733,
+   "largo": 63738,
+   "corto": 50956,
+   "neto": 12782,
+   "ratio_largo_corto": 1.251,
+   "cuentas": 95,
+   "sin_precio_liquidacion": 63242,
+   "liquidaciones_largos": {
+    "-0.225": 429
+   },
+   "liquidaciones_cortos": {
+    "+0.150": 34
+   }
+  },
+  "PEOPLE": {
+   "precio": 0.003954,
+   "largo": 56006,
+   "corto": 55353,
+   "neto": 653,
+   "ratio_largo_corto": 1.012,
+   "cuentas": 98,
+   "sin_precio_liquidacion": 56006,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.000": 101
+   }
+  },
+  "AIXBT": {
+   "precio": 0.010653,
+   "largo": 49607,
+   "corto": 57164,
+   "neto": -7557,
+   "ratio_largo_corto": 0.868,
+   "cuentas": 87,
+   "sin_precio_liquidacion": 49257,
+   "liquidaciones_largos": {
+    "-0.200": 55
+   },
+   "liquidaciones_cortos": {
+    "+0.125": 34
+   }
+  },
+  "BOME": {
+   "precio": 0.0004,
+   "largo": 56982,
+   "corto": 49447,
+   "neto": 7535,
+   "ratio_largo_corto": 1.152,
+   "cuentas": 104,
+   "sin_precio_liquidacion": 56695,
+   "liquidaciones_largos": {
+    "-0.175": 247
+   },
+   "liquidaciones_cortos": {
+    "+0.100": 47
+   }
+  },
+  "SOPH": {
+   "precio": 0.000623,
+   "largo": 50193,
+   "corto": 52703,
+   "neto": -2510,
+   "ratio_largo_corto": 0.952,
+   "cuentas": 116,
+   "sin_precio_liquidacion": 49706,
+   "liquidaciones_largos": {
+    "-0.225": 298
+   },
+   "liquidaciones_cortos": {
+    "+0.025": 50
+   }
+  },
+  "NEO": {
+   "precio": 1.308,
+   "largo": 17214,
+   "corto": 83359,
+   "neto": -66145,
+   "ratio_largo_corto": 0.207,
+   "cuentas": 100,
+   "sin_precio_liquidacion": 17137,
+   "liquidaciones_largos": {},
+   "liquidaciones_cortos": {
+    "+0.075": 84
+   }
+  }
+ }
+}
