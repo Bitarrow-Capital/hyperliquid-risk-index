@@ -26,6 +26,9 @@
  "0x0014188c6248fe272c6fd3df87d7f0a5a103edd6": {
   "primera_vez": "2026-11-23"
  },
+ "0x0019def63d7450a998c8ccce0ab3f6ca14d6f7e9": {
+  "primera_vez": "2026-12-15"
+ },
  "0x001d256c4de7ec64a5bd794fe8f06bf9ef05495f": {
   "primera_vez": "2026-09-25"
  },
@@ -77,6 +80,9 @@
  "0x004799177ea74569e2db7bec0454ec891e1f2ffe": {
   "primera_vez": "2026-11-05"
  },
+ "0x0049e83386ef4d00cfad1b1605ab812a9285eea5": {
+  "primera_vez": "2026-12-15"
+ },
  "0x004afa659f84a08fc6a4fd3ad3ad3ff49c13f25f": {
   "primera_vez": "2026-09-05"
  },
@@ -106,6 +112,9 @@
  },
  "0x005a0e315768b604db0908b2347406d472631ce0": {
   "primera_vez": "2026-11-03"
+ },
+ "0x0060c9c2d929d2fa2c262eaa29aea6ca50cdfe7f": {
+  "primera_vez": "2026-12-15"
  },
  "0x006447284ab874ba5c3f5bd4a7966da04b56c203": {
   "primera_vez": "2026-10-18"
@@ -403,6 +412,9 @@
  },
  "0x01683e8161e20a393e5391ae7d62e02121e991d8": {
   "primera_vez": "2026-09-09"
+ },
+ "0x0169265711c81126a74ed25c5ddc2519e3f2086e": {
+  "primera_vez": "2026-12-15"
  },
  "0x0171497f45b52d2dac44e88eccf9d57fe68526c4": {
   "primera_vez": "2026-10-09"
@@ -911,6 +923,9 @@
  "0x03246df7158a03ec82335b2152005793aa2e0949": {
   "primera_vez": "2026-11-30"
  },
+ "0x032887f5c4db8409b948551d8b3050ddbd5b49c2": {
+  "primera_vez": "2026-12-15"
+ },
  "0x0328c902f09b8f3850b1f10f9f59d7287a3bbb8c": {
   "primera_vez": "2026-11-13"
  },
@@ -994,6 +1009,9 @@
  },
  "0x037c77e68ef827f6f0e1d1ca478a9ff865e50f07": {
   "primera_vez": "2026-10-06"
+ },
+ "0x03816bc5a47a4d5edd0f8eed0cca71ab200c48c4": {
+  "primera_vez": "2026-12-15"
  },
  "0x03819f334f095948901d5a91845e62d7d1fdd1a7": {
   "primera_vez": "2026-09-28"
@@ -1117,6 +1135,9 @@
  },
  "0x03e8a5f7b7927afab1210fd1d2ce2f1e69206bba": {
   "primera_vez": "2026-12-04"
+ },
+ "0x03e95a51267085fa6de3f5d022de932be1196877": {
+  "primera_vez": "2026-12-15"
  },
  "0x03ef8f736498047c3349bb2c18311d1bb4a79054": {
   "primera_vez": "2026-10-29"
@@ -1568,6 +1589,9 @@
  "0x059b071a1c976c8729d5ce7c1d73022f24498e19": {
   "primera_vez": "2026-11-13"
  },
+ "0x059e4bd1f319ac6504666c1b94ee1e8b86a9214d": {
+  "primera_vez": "2026-12-15"
+ },
  "0x05a42708e46733da056d09e0a355bfd2c3054eba": {
   "primera_vez": "2026-12-05"
  },
@@ -1576,6 +1600,9 @@
  },
  "0x05a6e9672fc0a5c35b66e4f1e5df6615256171a3": {
   "primera_vez": "2026-09-19"
+ },
+ "0x05ae6ef6416dbfba6a9a1720c21538720c7f0458": {
+  "primera_vez": "2026-12-15"
  },
  "0x05b019870b42788f2f7746dd1ddf811f5c9f3290": {
   "primera_vez": "2026-09-13"
@@ -1792,6 +1819,9 @@
  },
  "0x069854fe385e529f168fd34acc27d761d2f97c2d": {
   "primera_vez": "2026-11-22"
+ },
+ "0x0698949b90f5cf1f63c3d509dcbdb32e9fe76368": {
+  "primera_vez": "2026-12-15"
  },
  "0x069898ca6d47d4f2f956755730aecc54f1ea624c": {
   "primera_vez": "2026-12-11"
@@ -2390,6 +2420,9 @@
  "0x090217e88c1d1775f299d727b7e86fe2ca22b732": {
   "primera_vez": "2026-09-19"
  },
+ "0x090699120ba7a4c975eddf20dda659d69ce3ccdb": {
+  "primera_vez": "2026-12-15"
+ },
  "0x0907600fb4637467e6f07e481564d1907fb34a32": {
   "primera_vez": "2026-10-12"
  },
@@ -2575,6 +2608,9 @@
  },
  "0x09c15d60a15eecea458260025f75b1c6353c5f16": {
   "primera_vez": "2026-09-05"
+ },
+ "0x09c1f85bb94ed518d6d95350038480106e1d32b8": {
+  "primera_vez": "2026-12-15"
  },
  "0x09c3e06826b4c1fc6543ea5008033981ac3428b3": {
   "primera_vez": "2026-09-25"
@@ -3461,6 +3497,9 @@
  "0x0ceaa24f1b4ac79f6624f4259d5e7a438036168d": {
   "primera_vez": "2026-12-13"
  },
+ "0x0cef94866943b50a81cd765c3d0b9b6891a30882": {
+  "primera_vez": "2026-12-15"
+ },
  "0x0cf706aa8d7260e3cd5fe0de11d7f3e899753e5b": {
   "primera_vez": "2026-09-05"
  },
@@ -3532,6 +3571,9 @@
  },
  "0x0d35e780030b3c0ad080175fcbb9efc3a785fb76": {
   "primera_vez": "2026-09-06"
+ },
+ "0x0d390670e4993b66ee6d8469f9531137404c1750": {
+  "primera_vez": "2026-12-15"
  },
  "0x0d3b6d48ced5f827e0ffb11162d36d8eadb39611": {
   "primera_vez": "2026-11-30"
@@ -3889,6 +3931,9 @@
  },
  "0x0eb3d7d10f17b274b4f322fa5da08f85225c52a5": {
   "primera_vez": "2026-09-12"
+ },
+ "0x0eb3fb1271b7836caa2cdeda56beb6429e14f85c": {
+  "primera_vez": "2026-12-15"
  },
  "0x0eb718edef0bda5bdb4660f575698f561aa4987d": {
   "primera_vez": "2026-12-11"
@@ -4282,6 +4327,9 @@
  },
  "0x104a66848f73b400ee4df075eab4838bb0d434b1": {
   "primera_vez": "2026-10-21"
+ },
+ "0x104fa96acac824ef4c3acac7155e94933870f5fc": {
+  "primera_vez": "2026-12-15"
  },
  "0x10547c9d4fe35e1b3916547366aeb79684082cb3": {
   "primera_vez": "2026-09-05"
@@ -5336,6 +5384,9 @@
  "0x1433e4b5349367a5870caeb4d4a2b89d1bd02754": {
   "primera_vez": "2026-09-22"
  },
+ "0x143921dd659d56cf5c2de588d7078ad37f477a59": {
+  "primera_vez": "2026-12-15"
+ },
  "0x143ac24e94c9281c99019246b00da0e9db86f00d": {
   "primera_vez": "2026-09-28"
  },
@@ -5912,6 +5963,9 @@
  "0x166952423a274361a0a4741b55326730e7fb7f0c": {
   "primera_vez": "2026-12-08"
  },
+ "0x166b0e967bf17571fc2df38064a36ed6871d6118": {
+  "primera_vez": "2026-12-15"
+ },
  "0x167124796524ade6995d3a8b2ff557235501bac3": {
   "primera_vez": "2026-11-11"
  },
@@ -6200,6 +6254,9 @@
  "0x177c7ba75ca2cec38d4a0e580b6e0da6a78cfb8d": {
   "primera_vez": "2026-10-18"
  },
+ "0x1780aeffa1f0a29fd0c4e5752ebd5c41f3cc8891": {
+  "primera_vez": "2026-12-15"
+ },
  "0x17825a67223791795947036336cf1865520d04a1": {
   "primera_vez": "2026-09-10"
  },
@@ -6280,6 +6337,9 @@
  },
  "0x17d3495e30abb89430eca90ab09b687c4c212fb9": {
   "primera_vez": "2026-09-25"
+ },
+ "0x17d4581e0e114521ccdb5a00c9c69a7a80b68152": {
+  "primera_vez": "2026-12-15"
  },
  "0x17d53286af4909319388f733a7158569f4e010e5": {
   "primera_vez": "2026-09-10"
@@ -6367,6 +6427,9 @@
  },
  "0x181c15461609dcd0b9b16f045829655af1287e9d": {
   "primera_vez": "2026-09-22"
+ },
+ "0x181d2af01117fdc82e719a7892adc19428abca87": {
+  "primera_vez": "2026-12-15"
  },
  "0x181d5304f99cdbbb33ce12e726d0b2e86f3d0c74": {
   "primera_vez": "2026-12-13"
@@ -6785,6 +6848,9 @@
  "0x19925a1ebf5ffbb5cd9a9ebbd62c7e88c002d485": {
   "primera_vez": "2026-11-10"
  },
+ "0x19951bdc5b2b5b3dbd3e3c5bf2775f5da6ec3959": {
+  "primera_vez": "2026-12-15"
+ },
  "0x1996ce1ec65972d0cbbbcb4c5715db547d683eb5": {
   "primera_vez": "2026-10-24"
  },
@@ -6971,6 +7037,9 @@
  "0x1a6d32917e47b59a5d642e381dbb5531157d30b2": {
   "primera_vez": "2026-11-25"
  },
+ "0x1a6f60df7f6692e9db72f789b2c27f5adfd48196": {
+  "primera_vez": "2026-12-15"
+ },
  "0x1a7493ed9f3384a4f502a0fe9b3dcfb12b28ebd4": {
   "primera_vez": "2026-12-13"
  },
@@ -7082,6 +7151,9 @@
  "0x1ad037e163a48e9d85b67da31812b5b0c5aec3a5": {
   "primera_vez": "2026-12-06"
  },
+ "0x1ad164cb0446d070a9caf23d1bed9b2cc3dae9b9": {
+  "primera_vez": "2026-12-15"
+ },
  "0x1ad3ac477478ff17d14166177753c36e4b3c60a6": {
   "primera_vez": "2026-09-24"
  },
@@ -7120,6 +7192,9 @@
  },
  "0x1af0e5da6ec84420b4ab6c0122d64e5b78cb24c1": {
   "primera_vez": "2026-09-30"
+ },
+ "0x1afc44507d69e7596ee12e50e1ced63b75cdcaf0": {
+  "primera_vez": "2026-12-15"
  },
  "0x1b01f2baa717b733b0c44c6068f7497f7e70a240": {
   "primera_vez": "2026-10-18"
@@ -7289,11 +7364,17 @@
  "0x1bad5d58f5caf63b061f03d331eab1fb83b4dccb": {
   "primera_vez": "2026-09-23"
  },
+ "0x1bafbd021e0cec43fe6fcd3d2a9a68012cc1dc99": {
+  "primera_vez": "2026-12-15"
+ },
  "0x1bb62428ca8bc2aab42a4050e9871fba9c417cdf": {
   "primera_vez": "2026-12-14"
  },
  "0x1bb8e794cc9a8a6b000bd6c47a8f01cf875e39f2": {
   "primera_vez": "2026-09-16"
+ },
+ "0x1bc2fe26fed6cb61517b3373c0d60c6597580053": {
+  "primera_vez": "2026-12-15"
  },
  "0x1bc81d4167d9eb87fba267f5ef9912a86079c956": {
   "primera_vez": "2026-12-10"
@@ -8411,6 +8492,9 @@
  "0x2047dfed0cd20609d71c7d25d3fc2b3a593e5b83": {
   "primera_vez": "2026-10-14"
  },
+ "0x204af80a583f728ee9f74b925fd9fdf5949a0ee2": {
+  "primera_vez": "2026-12-15"
+ },
  "0x20539c27858ec4f0f5c449bf8c72d5009da5511a": {
   "primera_vez": "2026-12-05"
  },
@@ -8479,6 +8563,9 @@
  },
  "0x2098dc32e06d1676c522daf6a7dd564432112755": {
   "primera_vez": "2026-09-24"
+ },
+ "0x209c459fab4ad7b020f6f2407f75559d1ca2f449": {
+  "primera_vez": "2026-12-15"
  },
  "0x20a1eb2dfeeab5ba8b46df1b9b147772010cb375": {
   "primera_vez": "2026-10-07"
@@ -8579,6 +8666,9 @@
  "0x2105344a4f1a58c4886648c79d7c6258d8c05fcb": {
   "primera_vez": "2026-11-19"
  },
+ "0x2105bf5e281b6dc51e5f8f0d4a444a3dac3ce563": {
+  "primera_vez": "2026-12-15"
+ },
  "0x210824e09723d98de21d42d60cabbff352086e9f": {
   "primera_vez": "2026-12-01"
  },
@@ -8663,6 +8753,9 @@
  "0x215d41b79d0aa6a8cf5f25377a88b612746af80a": {
   "primera_vez": "2026-10-14"
  },
+ "0x216c0ab0d394f830951d7bc59dde1afb215f8242": {
+  "primera_vez": "2026-12-15"
+ },
  "0x21703357276c8fc29af6add1853f13c56434e801": {
   "primera_vez": "2026-11-13"
  },
@@ -8714,11 +8807,20 @@
  "0x2194f2ed21534526b448d25172c0c82c868d617c": {
   "primera_vez": "2026-10-29"
  },
+ "0x219507942a1c47a1f0139c7120b7aee62ec190b6": {
+  "primera_vez": "2026-12-15"
+ },
+ "0x2195158a3d8a356cdd8a58e46c5ad0fb84539afc": {
+  "primera_vez": "2026-12-15"
+ },
  "0x219b440ed5dbebb60445826c4b3fddd28001688a": {
   "primera_vez": "2026-10-09"
  },
  "0x219d130a0b0196bf112b628c4fcaedc2182c546e": {
   "primera_vez": "2026-10-27"
+ },
+ "0x21a2ba3a8bd9da5201ce1e0fab5f4243c5040b14": {
+  "primera_vez": "2026-12-15"
  },
  "0x21a3f1f1cd232e43abd39e23f7b1b820efba4a78": {
   "primera_vez": "2026-09-30"
@@ -9179,6 +9281,9 @@
  "0x236c0808061e50ce9836bca8ae6f29c9af7aaa03": {
   "primera_vez": "2026-12-04"
  },
+ "0x236c67ce6b10f8b461aceba0f8099c66171d66f7": {
+  "primera_vez": "2026-12-15"
+ },
  "0x23721b0d9a4709fd54a8541b677041db5f56a1d7": {
   "primera_vez": "2026-11-10"
  },
@@ -9389,6 +9494,9 @@
  "0x243106431df650112f6a5167e3f0f6faef326f59": {
   "primera_vez": "2026-11-20"
  },
+ "0x243591bd258a952a5e02b995527b30c8b18bd9f9": {
+  "primera_vez": "2026-12-15"
+ },
  "0x24407d775ea599b62c4273dbcf0af0140a187721": {
   "primera_vez": "2026-11-23"
  },
@@ -9548,6 +9656,9 @@
  "0x24e19794a4eb4e4f8d2b1f03ed9f06756b334226": {
   "primera_vez": "2026-09-05"
  },
+ "0x24e1c8186355946f98f6aab3b7c94ba8e70894cd": {
+  "primera_vez": "2026-12-15"
+ },
  "0x24e3e922e187980ae9c88cf95e9c0251aeef702f": {
   "primera_vez": "2026-10-13"
  },
@@ -9562,6 +9673,9 @@
  },
  "0x24f678d811dc93b4ba7ea03ebdd9ab4c5cdb57cb": {
   "primera_vez": "2026-10-09"
+ },
+ "0x24f85d8c867b3992a0a01f59d4b92510917e709f": {
+  "primera_vez": "2026-12-15"
  },
  "0x24f9940dfe9eb3e69d2833a8b1d9d343e4990689": {
   "primera_vez": "2026-09-11"
@@ -9646,6 +9760,9 @@
  },
  "0x255203b6333b1bd4f56b59c2b286fc4d29db3367": {
   "primera_vez": "2026-11-11"
+ },
+ "0x255227f731709bfe80c62c6171470b614f74ed14": {
+  "primera_vez": "2026-12-15"
  },
  "0x2554b5ae96f30adc264e7173c1eda5ff80f73cfe": {
   "primera_vez": "2026-11-03"
@@ -9962,6 +10079,9 @@
  "0x26473a3ce623c9e92f93d0f0872cb7d5f78eb0e4": {
   "primera_vez": "2026-11-16"
  },
+ "0x264c8e6ff6ccccb44d238de97a1a9c962c5612cd": {
+  "primera_vez": "2026-12-15"
+ },
  "0x264d70bf1609b8a1150b02fefa9e8f83baf7d042": {
   "primera_vez": "2026-11-09"
  },
@@ -10019,6 +10139,9 @@
  "0x2686e9f5c5425faebe1711e0141c0e7a9ac1e070": {
   "primera_vez": "2026-10-22"
  },
+ "0x268b4c4a92a8379e42655a786418f56d8672a108": {
+  "primera_vez": "2026-12-15"
+ },
  "0x268d1c06520c9cee56f4336de8919d786a889ae1": {
   "primera_vez": "2026-11-13"
  },
@@ -10057,6 +10180,9 @@
  },
  "0x26a8a3974770ea733f79fb37999f7f8337fb54f0": {
   "primera_vez": "2026-10-06"
+ },
+ "0x26aa6705b4d6aaf8a3bf6300c76e3332f00e8b8c": {
+  "primera_vez": "2026-12-15"
  },
  "0x26abec9dc548938b1d3391490f57352c0e207116": {
   "primera_vez": "2026-09-05"
@@ -11399,6 +11525,9 @@
  "0x2baf4b939ed8209d5328fb454ebd0a5f891fc84d": {
   "primera_vez": "2026-11-23"
  },
+ "0x2bb2cf8b4d31c7f7cddf8603cc212164f337cb3e": {
+  "primera_vez": "2026-12-15"
+ },
  "0x2bb4fa9da203eb251a9085c5e0290d8bfbfb0eb3": {
   "primera_vez": "2026-10-13"
  },
@@ -11687,6 +11816,9 @@
  "0x2cf2016f93ec5befb033fb37ac79d0d4e9c4d2c7": {
   "primera_vez": "2026-11-02"
  },
+ "0x2cf8e281e3fcf1e0e90ed117401cd9abce795fc0": {
+  "primera_vez": "2026-12-15"
+ },
  "0x2cfa1df14ce07bff0bcbef2b1171e4759f913290": {
   "primera_vez": "2026-11-30"
  },
@@ -11785,6 +11917,9 @@
  },
  "0x2d52f7bae61912f7217351443ea8a226996a3def": {
   "primera_vez": "2026-09-23"
+ },
+ "0x2d5425033260cfb66b6dc2ba8239524a24787c28": {
+  "primera_vez": "2026-12-15"
  },
  "0x2d55f3d446bb3261648354ef34508213561ef6b1": {
   "primera_vez": "2026-10-04"
@@ -11908,6 +12043,9 @@
  },
  "0x2dda7ea67f837f4b72b6d6602fd239db7de8a52b": {
   "primera_vez": "2026-11-10"
+ },
+ "0x2ddb512dd77583475d84b3b31f28469c9def531e": {
+  "primera_vez": "2026-12-15"
  },
  "0x2ddb6ca0ac491055b6b3dece27c32cead3d98c75": {
   "primera_vez": "2026-11-07"
@@ -12140,6 +12278,9 @@
  "0x2eb6802db7151b4a82975686a918a60b324582ee": {
   "primera_vez": "2026-09-11"
  },
+ "0x2eb74078895072e4662e45d364bee91c02e0cd07": {
+  "primera_vez": "2026-12-15"
+ },
  "0x2eb773a0625659f5cd62cb8a763baca7ba73341d": {
   "primera_vez": "2026-10-11"
  },
@@ -12163,6 +12304,9 @@
  },
  "0x2ed0c557a2cdfe3f69768fc6ec037fb77c13093c": {
   "primera_vez": "2026-09-05"
+ },
+ "0x2ed1de0d5467fe9e907da461b139cc3072ad3ba9": {
+  "primera_vez": "2026-12-15"
  },
  "0x2ed2b18572ce63af9468aa62a61f775287159d47": {
   "primera_vez": "2026-10-29"
@@ -12539,6 +12683,9 @@
  "0x304c205bae94e589f4041202e03e3a9437819f10": {
   "primera_vez": "2026-10-23"
  },
+ "0x3054004e038ceff287532e97870ebed490c5d02c": {
+  "primera_vez": "2026-12-15"
+ },
  "0x3054f2b1df2e371d0bb8c6296d5488c50b0f960c": {
   "primera_vez": "2026-09-13"
  },
@@ -12836,6 +12983,9 @@
  "0x3160cda0ed2e7c0f935677ae76fb989de5585e67": {
   "primera_vez": "2026-12-09"
  },
+ "0x316aa40f5b12ce85ca35978d4a528858fb189532": {
+  "primera_vez": "2026-12-15"
+ },
  "0x316b98c6df382bd218186d0766966459a199dd04": {
   "primera_vez": "2026-11-28"
  },
@@ -12961,6 +13111,9 @@
  },
  "0x31f9339309114c4423bee07db6aed64821c929d3": {
   "primera_vez": "2026-10-29"
+ },
+ "0x31f9d4d2fe1ce7a0f78584155499056f0bf11d18": {
+  "primera_vez": "2026-12-15"
  },
  "0x31fe86dadaf5fe01b3a411770338e09ef49553ba": {
   "primera_vez": "2026-09-06"
@@ -13388,6 +13541,9 @@
  "0x3390be424d5fd060eb6a3fa602e4e6a3ddaa359b": {
   "primera_vez": "2026-12-11"
  },
+ "0x3392a168020af7a2defb8eb26af546bbfd026df2": {
+  "primera_vez": "2026-12-15"
+ },
  "0x3393db2fc9e36570b7227a8e193c3ad2697f50dd": {
   "primera_vez": "2026-09-26"
  },
@@ -13568,6 +13724,9 @@
  "0x348cc19d0215eaa4f850fc1e4472b30da2771eee": {
   "primera_vez": "2026-09-20"
  },
+ "0x3490bef16ad8f583b5dd771b1f647319e8d9887f": {
+  "primera_vez": "2026-12-15"
+ },
  "0x349369d6a8b393eeede9bae3d61b06fe329b1bbd": {
   "primera_vez": "2026-09-08"
  },
@@ -13630,6 +13789,9 @@
  },
  "0x34d2e0a6fcb9259455f7517a5cf297d0a4cb28d4": {
   "primera_vez": "2026-09-08"
+ },
+ "0x34d2e7d9db28d2be8979596f37669505a9e18520": {
+  "primera_vez": "2026-12-15"
  },
  "0x34d2fcfa5ca12c981c47b72592fb9c20f7e0ac3f": {
   "primera_vez": "2026-10-18"
@@ -13927,6 +14089,9 @@
  },
  "0x35d3e357146c250c129118edc4d5928f3df2a492": {
   "primera_vez": "2026-09-13"
+ },
+ "0x35d589dde35f9fbced16028c787ac50ff1b94c12": {
+  "primera_vez": "2026-12-15"
  },
  "0x35d92bd6571d0bdc5413250b28692e6be905d67b": {
   "primera_vez": "2026-12-11"
@@ -14411,6 +14576,9 @@
  "0x37c1e493c8a452ab3f5a6d01fda87795b91e7851": {
   "primera_vez": "2026-09-27"
  },
+ "0x37c26d9ae358b99593713a824d440942ab2c9a53": {
+  "primera_vez": "2026-12-15"
+ },
  "0x37c3f9fc54cd6fcbcc23920d8d0530548ee6a825": {
   "primera_vez": "2026-09-05"
  },
@@ -14864,6 +15032,9 @@
  "0x396420275cfd834c62c5de79d9c779882adc1bba": {
   "primera_vez": "2026-11-25"
  },
+ "0x3964b71eee81a077e5fd719ebb0ed067e0e06a1e": {
+  "primera_vez": "2026-12-15"
+ },
  "0x396703e8af62057e55e7b3b65ea2920293896573": {
   "primera_vez": "2026-10-30"
  },
@@ -15074,6 +15245,9 @@
  "0x3a38bcf0ffa7a34d76334995c4d204cd0f0db130": {
   "primera_vez": "2026-09-05"
  },
+ "0x3a3fa5eaa43b98134aec295c7383a4b88c1a0d23": {
+  "primera_vez": "2026-12-15"
+ },
  "0x3a3fe1cb66728282116802306093e327477cbbf1": {
   "primera_vez": "2026-10-21"
  },
@@ -15257,6 +15431,9 @@
  "0x3ad45e9ebbe1dc53b74666949af6cf69ee8bd6d2": {
   "primera_vez": "2026-09-05"
  },
+ "0x3ad9c15063a4ac42b12024afae3a80b6008f87af": {
+  "primera_vez": "2026-12-15"
+ },
  "0x3adbb5d09253ecb4fe0500292ca451efb5bc760a": {
   "primera_vez": "2026-09-13"
  },
@@ -15359,6 +15536,9 @@
  "0x3b40d21d27c22aaa24c07ca6f157e3ccee97898c": {
   "primera_vez": "2026-11-29"
  },
+ "0x3b437e5cdb1dac5705695b08a970e05df64bbf24": {
+  "primera_vez": "2026-12-15"
+ },
  "0x3b449caac1f262e2453a728b8ea5dc89ef6027de": {
   "primera_vez": "2026-10-08"
  },
@@ -15403,6 +15583,9 @@
  },
  "0x3b63bbf52aa94016b61ee8d6809253f915d61411": {
   "primera_vez": "2026-09-24"
+ },
+ "0x3b689568f1bdc876c121fe2625e58ca6c66ab78f": {
+  "primera_vez": "2026-12-15"
  },
  "0x3b6d9bd5c6061576c746db8f8e486fc898705717": {
   "primera_vez": "2026-12-04"
@@ -16031,6 +16214,9 @@
  "0x3e007f30a3a6f4db55f7657672c7cdd7a3a74bb3": {
   "primera_vez": "2026-11-12"
  },
+ "0x3e04af53a9e708c424fe0ed0ebc68f298d59402b": {
+  "primera_vez": "2026-12-15"
+ },
  "0x3e051c89cd06e6867ce98c758fcc665d2148e1bb": {
   "primera_vez": "2026-09-15"
  },
@@ -16460,6 +16646,9 @@
  "0x3f87ce920be129d63a88417b6fafdb5988c826c6": {
   "primera_vez": "2026-09-20"
  },
+ "0x3f88362302f7f42634b5cb660814b8542586ebe5": {
+  "primera_vez": "2026-12-15"
+ },
  "0x3f896e89399db9e2fdeedbcfd9596cbd4e5b198d": {
   "primera_vez": "2026-12-14"
  },
@@ -16486,6 +16675,9 @@
  },
  "0x3fa14912088f61fc842c9a7237d3b22ee9500028": {
   "primera_vez": "2026-11-04"
+ },
+ "0x3fa7f3c357bc21f2f7c40fe92ae6897b82d75ed2": {
+  "primera_vez": "2026-12-15"
  },
  "0x3fa97b5175af47577546b7be79fc0ef444f9bdcc": {
   "primera_vez": "2026-09-30"
@@ -17248,6 +17440,9 @@
  },
  "0x42967bfe83090846a191956fb1a30888f804a8e5": {
   "primera_vez": "2026-09-10"
+ },
+ "0x4297f4cb16cbbd77cc816ca56d6e31d0cbf5001d": {
+  "primera_vez": "2026-12-15"
  },
  "0x42982dafd5577db35255bb1dab0b288464844de1": {
   "primera_vez": "2026-09-05"
@@ -18032,6 +18227,9 @@
  "0x4591fbea745117dc7f2929709749f3fa8e2aebc3": {
   "primera_vez": "2026-11-26"
  },
+ "0x459407c2e897be951256192479bfb21743c7ee72": {
+  "primera_vez": "2026-12-15"
+ },
  "0x459410a67081812fb7719a9563914bbd4c794167": {
   "primera_vez": "2026-12-06"
  },
@@ -18157,6 +18355,9 @@
  },
  "0x460504e6a4cb30913eaf3741095dcd3bd1bbc425": {
   "primera_vez": "2026-09-05"
+ },
+ "0x4605240f58aa49cba7c9c842fe8f7e6a635d3a8f": {
+  "primera_vez": "2026-12-15"
  },
  "0x4606e2af9299529a568e6f299ad829b16a094899": {
   "primera_vez": "2026-11-10"
@@ -19835,6 +20036,9 @@
  "0x4ca68df84fb80a0942910f62eb2a2bd411bfcbb2": {
   "primera_vez": "2026-09-22"
  },
+ "0x4ca7a30becac079598c827e6ae40b4d98e9448b1": {
+  "primera_vez": "2026-12-15"
+ },
  "0x4cae5bed586f6e73ae54ebd40a4ac4ed2c477c34": {
   "primera_vez": "2026-09-05"
  },
@@ -20339,6 +20543,9 @@
  "0x4eb062c01e715193e4164c0bddad8ba9f1f42eaa": {
   "primera_vez": "2026-09-23"
  },
+ "0x4eb1c8bf7c7b1e93494d21d6c8973e0059d10002": {
+  "primera_vez": "2026-12-15"
+ },
  "0x4eb9c237348ce75464f10435e3bfa274a99dc2e3": {
   "primera_vez": "2026-12-09"
  },
@@ -20680,6 +20887,9 @@
  },
  "0x4fef6587213054c051ef5ad65ee1a5410c8425ae": {
   "primera_vez": "2026-10-28"
+ },
+ "0x4ff3db8bcf7a9c345d1a63a0af5a82c37e5b4f72": {
+  "primera_vez": "2026-12-15"
  },
  "0x4ff5aa39e61101fcdeebcbf191568bef2038c3ca": {
   "primera_vez": "2026-10-11"
@@ -21539,6 +21749,9 @@
  "0x534e39501acc0a993f2cf69c8e19e4f49388272a": {
   "primera_vez": "2026-09-12"
  },
+ "0x534f258a6381073fd241c408b76eaea1c33129cc": {
+  "primera_vez": "2026-12-15"
+ },
  "0x534f75b9b1df2bceb2afdf2a1f0f0288029d2622": {
   "primera_vez": "2026-10-01"
  },
@@ -21905,6 +22118,9 @@
  "0x54afbd6e03892dbd38984c5b030d93dd590bfb1b": {
   "primera_vez": "2026-09-27"
  },
+ "0x54b1b6c7cc0ad01957fd5971ed79911b14a44501": {
+  "primera_vez": "2026-12-15"
+ },
  "0x54b1c9f1543413c81b3b93e6f058467cd798abac": {
   "primera_vez": "2026-11-27"
  },
@@ -22231,6 +22447,9 @@
  },
  "0x55c97370f353f3fd0fcd9ffb2153d6924c247414": {
   "primera_vez": "2026-09-09"
+ },
+ "0x55ce5e5e4680f3622ff38aa12592be69605485de": {
+  "primera_vez": "2026-12-15"
  },
  "0x55cf670c066b6da478aa8efb0d0af25eca5e3622": {
   "primera_vez": "2026-11-24"
@@ -23356,6 +23575,9 @@
  },
  "0x59ff895b12ddbd42fe6aaa6a89c324c1bfee8f3c": {
   "primera_vez": "2026-09-25"
+ },
+ "0x5a00db155fb3ff660907947e2b9838a3a7bac7cc": {
+  "primera_vez": "2026-12-15"
  },
  "0x5a0321b2ca3b71bbcbd54ffedc9a04be0557eb2d": {
   "primera_vez": "2026-09-27"
@@ -24542,6 +24764,9 @@
  "0x5e6538122a108876e9994c5ae652b15ea6a86e73": {
   "primera_vez": "2026-09-27"
  },
+ "0x5e6ae4983fde924207088eafa9ee367ce0ed0bc0": {
+  "primera_vez": "2026-12-15"
+ },
  "0x5e6af54f345f8997c760f01daff6751adcb9f0c6": {
   "primera_vez": "2026-11-11"
  },
@@ -24667,6 +24892,9 @@
  },
  "0x5f0352f0d4e006970fa8bedbee77aed3e6a47e9e": {
   "primera_vez": "2026-10-24"
+ },
+ "0x5f0511fad449b90f3d01f6811d00d1d94d14ea9c": {
+  "primera_vez": "2026-12-15"
  },
  "0x5f09e30abb2055a8ae15f380c7094df99836bb13": {
   "primera_vez": "2026-09-17"
@@ -24974,6 +25202,9 @@
  "0x60567949caa48bc943fd8501cc6ca38c8a506f91": {
   "primera_vez": "2026-10-27"
  },
+ "0x605b1de1af1a97f50fdb1f13e199c45268ea2b02": {
+  "primera_vez": "2026-12-15"
+ },
  "0x60612f0d2f5509982b7d405c8d8f994193b39be5": {
   "primera_vez": "2026-11-18"
  },
@@ -25123,6 +25354,9 @@
  },
  "0x6107b2e04641622774a2c2b1473f5c84014139d9": {
   "primera_vez": "2026-09-29"
+ },
+ "0x61080c02be53656880855931987561006ff6067d": {
+  "primera_vez": "2026-12-15"
  },
  "0x610da21784fe296df6f9ac1be7f4308b4a2d0ff2": {
   "primera_vez": "2026-10-12"
@@ -26150,6 +26384,9 @@
  "0x64dcbab242fb8e74be5c94d831bc6246fdae4ef4": {
   "primera_vez": "2026-11-18"
  },
+ "0x64dd94a37ef1076ba7460c55225b3ff6665ba68a": {
+  "primera_vez": "2026-12-15"
+ },
  "0x64e46120a8a7b98123b2138fd1f6ecfcb6f6ca02": {
   "primera_vez": "2026-09-06"
  },
@@ -26873,6 +27110,9 @@
  "0x674eb70d037528209c59e3e4c25989f727b00046": {
   "primera_vez": "2026-11-05"
  },
+ "0x6752b00c7b54d226101b7fa2b8b3c3de63edeb2b": {
+  "primera_vez": "2026-12-15"
+ },
  "0x6755e59a81314f51e9a9894bb323f2d901052edb": {
   "primera_vez": "2026-09-16"
  },
@@ -27097,6 +27337,9 @@
  },
  "0x6820fe4742548bff0d8cd478caed14ff7191e68b": {
   "primera_vez": "2026-12-03"
+ },
+ "0x6821d556a1799558738bea48962973690d726116": {
+  "primera_vez": "2026-12-15"
  },
  "0x6824b793353a8b9f370604f43f811e6dddf4e9dd": {
   "primera_vez": "2026-10-06"
@@ -27368,6 +27611,9 @@
  "0x69019a793f9a2ce32feaec6719ca562296e613c2": {
   "primera_vez": "2026-10-14"
  },
+ "0x69047e3a1cf9eef71f8d862f16608f300c755d1d": {
+  "primera_vez": "2026-12-15"
+ },
  "0x6915ffbdff5f6006bbbeccf86527fc2a4d480d55": {
   "primera_vez": "2026-09-09"
  },
@@ -27520,6 +27766,9 @@
  },
  "0x698c556498ecc9d48e444dd46db704575a591074": {
   "primera_vez": "2026-11-01"
+ },
+ "0x698da8663df8c6ad2b8d59dc957dd59e3e9e644d": {
+  "primera_vez": "2026-12-15"
  },
  "0x6990f0db28d6417cdcd3aecb6dee329b6c95959a": {
   "primera_vez": "2026-11-03"
@@ -28184,6 +28433,9 @@
  "0x6c1fda7ef6946e9ef82331d71b5ff528dd2efed0": {
   "primera_vez": "2026-10-05"
  },
+ "0x6c211329db0763579a0959a28b605ad4d3e5af15": {
+  "primera_vez": "2026-12-15"
+ },
  "0x6c21a72f2fb8b2eae0f2d238f31125a65b6866f3": {
   "primera_vez": "2026-12-01"
  },
@@ -28619,6 +28871,9 @@
  "0x6daf936e560ece3448091bce6cf319e6ca49499a": {
   "primera_vez": "2026-10-14"
  },
+ "0x6db0a7304fee05fb977968d9936aeedda7840297": {
+  "primera_vez": "2026-12-15"
+ },
  "0x6db261b925a8cc1e2ae198c3d19918537bbf06dd": {
   "primera_vez": "2026-10-01"
  },
@@ -29021,6 +29276,9 @@
  "0x6f46cb8e6070d4994a0a045e647b950f93a61057": {
   "primera_vez": "2026-12-11"
  },
+ "0x6f473223359aa48b6ff0600160a77ab6103fff7e": {
+  "primera_vez": "2026-12-15"
+ },
  "0x6f4823e660915982cc7a58ba9287e9d4bb39ae12": {
   "primera_vez": "2026-09-23"
  },
@@ -29330,6 +29588,9 @@
  "0x704018450ef54e6dc32e2bb307ff702ede6fe53a": {
   "primera_vez": "2026-12-04"
  },
+ "0x7040f491c9c14539849983cb8b6eb1e1dcf41b91": {
+  "primera_vez": "2026-12-15"
+ },
  "0x70425adb03d3e41d529d4d5e2addf67b873883c2": {
   "primera_vez": "2026-11-14"
  },
@@ -29468,6 +29729,9 @@
  "0x70ef65f06302fb6433b082af94c537759963fc8d": {
   "primera_vez": "2026-11-23"
  },
+ "0x70f0c52f3e9cd804a8a8f25ba747851f697769f2": {
+  "primera_vez": "2026-12-15"
+ },
  "0x70f26813b1c2d66c04750ceca29b527341348684": {
   "primera_vez": "2026-12-09"
  },
@@ -29536,6 +29800,9 @@
  },
  "0x7143ac535f58ac26e418d12d2423e6ee095345c4": {
   "primera_vez": "2026-11-15"
+ },
+ "0x7143cd4580a5d4c3a084d6bc3fb90a1711e842fc": {
+  "primera_vez": "2026-12-15"
  },
  "0x714afcc65d35610ad935f206ff235d441492555f": {
   "primera_vez": "2026-10-18"
@@ -30412,6 +30679,9 @@
  },
  "0x74969e06398005b991828939c8795496c4a5f1b2": {
   "primera_vez": "2026-10-12"
+ },
+ "0x749ca2a932a9a051e42817e24ec5072ca34f52d8": {
+  "primera_vez": "2026-12-15"
  },
  "0x749de1b5f5cb1f58f4c313784970a4d8aaef0e7d": {
   "primera_vez": "2026-10-25"
@@ -31291,6 +31561,9 @@
  },
  "0x77d9b268cbd18bdea818cc8b9509daedbcfc72d4": {
   "primera_vez": "2026-10-17"
+ },
+ "0x77dc867ce689107f954c910b73845234d7fdc820": {
+  "primera_vez": "2026-12-15"
  },
  "0x77dd0bd2517f4da41d20915f6f1073b11545fbae": {
   "primera_vez": "2026-09-28"
@@ -32609,6 +32882,9 @@
  "0x7c6c61621846c346e05fbc39bbb9ec6ce1c5dc49": {
   "primera_vez": "2026-10-22"
  },
+ "0x7c6f1a0590838b3d989f02a0992d1c462bb5e04d": {
+  "primera_vez": "2026-12-15"
+ },
  "0x7c6f3fcb04def7e2bd51385191fa1b32b1021648": {
   "primera_vez": "2026-09-17"
  },
@@ -32695,6 +32971,9 @@
  },
  "0x7cb4453b14dc2dc28813f21cd6c4b77e89ca40a9": {
   "primera_vez": "2026-09-26"
+ },
+ "0x7cba0d4f279744298b4fd741a6b889af0fc7a696": {
+  "primera_vez": "2026-12-15"
  },
  "0x7cbb112ae5c7e6d9389713144ecab7d71e7ee1b5": {
   "primera_vez": "2026-10-22"
@@ -33377,6 +33656,9 @@
  "0x7f7b56d1829d3c81607be50848509c234d6ddfd1": {
   "primera_vez": "2026-09-15"
  },
+ "0x7f7ebe4fb26c09c228d8997d51929f4c0a1fd86f": {
+  "primera_vez": "2026-12-15"
+ },
  "0x7f80c04c3533b4c938cee2dda4438eeb9568fb66": {
   "primera_vez": "2026-10-13"
  },
@@ -33650,6 +33932,9 @@
  "0x8089e879fb42c62fb81a2ee3bcc6eec2bfc78aa1": {
   "primera_vez": "2026-11-24"
  },
+ "0x808b167adbd664a5b38241ea23f359712e068423": {
+  "primera_vez": "2026-12-15"
+ },
  "0x808e719080e023acd45726d53404664b01f7bdd1": {
   "primera_vez": "2026-11-14"
  },
@@ -33805,6 +34090,9 @@
  },
  "0x81199445a78b688f7e759cbbf2e963e6660af0e3": {
   "primera_vez": "2026-09-29"
+ },
+ "0x8119cf9a24a8663bbff8168f92e601e8166f724c": {
+  "primera_vez": "2026-12-15"
  },
  "0x811a58fd113399875945b9699c7b02c49e579a0c": {
   "primera_vez": "2026-09-17"
@@ -33983,6 +34271,9 @@
  "0x81d96d76e102f628fc2a4ce149ddab2c7ceef04d": {
   "primera_vez": "2026-10-08"
  },
+ "0x81e0442e61e4a9948e8087310237d111ddd5a86c": {
+  "primera_vez": "2026-12-15"
+ },
  "0x81e87683e1aa87dc6005de68d8d20c69843d53db": {
   "primera_vez": "2026-10-11"
  },
@@ -34120,6 +34411,9 @@
  },
  "0x825fe0cf5d57f09c06a2ea7a4aaae2a79b81aedb": {
   "primera_vez": "2026-12-12"
+ },
+ "0x8262d71e75663863b2fab85e12c4f7d3d468f667": {
+  "primera_vez": "2026-12-15"
  },
  "0x8265feeb89d998724e05dcdb8adf942e0ad1ad3f": {
   "primera_vez": "2026-09-07"
@@ -34379,6 +34673,9 @@
  "0x837f152842664e7ef446e0b0ec198b75fca08068": {
   "primera_vez": "2026-10-07"
  },
+ "0x83801ea2d893553b3512c5f40d64239abd33e5e7": {
+  "primera_vez": "2026-12-15"
+ },
  "0x83882c4b798fd1db4c6f5efa9e52656a01d4d00f": {
   "primera_vez": "2026-09-16"
  },
@@ -34555,6 +34852,9 @@
  },
  "0x8464eb6ef6b8cdf2d161f46aaabce96068dceccb": {
   "primera_vez": "2026-10-26"
+ },
+ "0x846c43819dd4fe4048d29a4b8d10fcbac0703399": {
+  "primera_vez": "2026-12-15"
  },
  "0x846d04900be5ebdbe6b22c607f8184dc1bc1fb02": {
   "primera_vez": "2026-11-17"
@@ -35084,6 +35384,9 @@
  "0x8684f66187980f097994c98429c89217ef4e63ce": {
   "primera_vez": "2026-10-31"
  },
+ "0x8690823c1d768bf0f97722713ddee272ea8c2fe1": {
+  "primera_vez": "2026-12-15"
+ },
  "0x86914e6492aab9847dfd8d088060ba2075bb315c": {
   "primera_vez": "2026-10-11"
  },
@@ -35125,6 +35428,9 @@
  },
  "0x86b98b7c2fae392bd567320f5cc304700f3f2261": {
   "primera_vez": "2026-10-27"
+ },
+ "0x86bc9bd36cedcdb18cdb684a66c09cd3622417f0": {
+  "primera_vez": "2026-12-15"
  },
  "0x86c8ae875c757e1c8631968d61c1815998c70aea": {
   "primera_vez": "2026-09-24"
@@ -35188,6 +35494,9 @@
  },
  "0x870672be9f861289976ddc2fdef19bee58b5fc5d": {
   "primera_vez": "2026-12-11"
+ },
+ "0x87095b40e9b67a68fd33e86e64d3aec90664c435": {
+  "primera_vez": "2026-12-15"
  },
  "0x870a4276a7770e7dec60e9582a034937ea2c98ba": {
   "primera_vez": "2026-09-05"
@@ -35451,6 +35760,9 @@
  "0x87f768a9c8e68b4fc5078ad983c5d524260c809b": {
   "primera_vez": "2026-09-05"
  },
+ "0x87f7c1670a84f92b78ca1f94ac1a38a1986fa52c": {
+  "primera_vez": "2026-12-15"
+ },
  "0x87f8d5e8f23a849a6cd4b4cbbc8a9d784477b5a2": {
   "primera_vez": "2026-09-09"
  },
@@ -35618,6 +35930,9 @@
  },
  "0x88888888ef3cc03c90f508e2d3c0e1b4804ccd98": {
   "primera_vez": "2026-11-27"
+ },
+ "0x888a4614f90293cc15452976a9c6f5952f5fca73": {
+  "primera_vez": "2026-12-15"
  },
  "0x888c90e1746a306dba58ba0edd43151db5ce02de": {
   "primera_vez": "2026-11-10"
@@ -36408,6 +36723,9 @@
  "0x8b8213e84b36fff8dec13a190c12bc5ec8fa0f3c": {
   "primera_vez": "2026-09-24"
  },
+ "0x8b87ba04b378efc94d42f6d82ef7e6f52e48e4fd": {
+  "primera_vez": "2026-12-15"
+ },
  "0x8b8f4a36d9d601c63de673ab89faa6f02fa640b0": {
   "primera_vez": "2026-10-13"
  },
@@ -36431,6 +36749,9 @@
  },
  "0x8b95a88e0f8ec3aa04d643cd6f004110e3acaa56": {
   "primera_vez": "2026-11-20"
+ },
+ "0x8b962a13ac254ab8ffdceba227515e9d8abd8016": {
+  "primera_vez": "2026-12-15"
  },
  "0x8b9da005316ecfd7022ccca9b6231281e5c47b28": {
   "primera_vez": "2026-09-08"
@@ -36506,6 +36827,9 @@
  },
  "0x8be37c37f9532276643b27f75daaf4b102f4c8f0": {
   "primera_vez": "2026-10-06"
+ },
+ "0x8be8d1ddf8441c5ef9af0dabd1132f761b46497e": {
+  "primera_vez": "2026-12-15"
  },
  "0x8bea775107d7388259b0b430079ffa7eb5dec2a6": {
   "primera_vez": "2026-09-08"
@@ -37479,6 +37803,9 @@
  "0x8fc7c0442e582bca195978c5a4fdec2e7c5bb0f7": {
   "primera_vez": "2026-10-01"
  },
+ "0x8fca07814302a440429a6f53886b3282941dcbd8": {
+  "primera_vez": "2026-12-15"
+ },
  "0x8fcb895c7980420469202951558119fad0265d65": {
   "primera_vez": "2026-10-30"
  },
@@ -38334,6 +38661,9 @@
  "0x92f70809a8ce94a2493092ae4f4d05f8707b9376": {
   "primera_vez": "2026-09-27"
  },
+ "0x92f746c7d7f6c4ece6598728a10d392c8db4e933": {
+  "primera_vez": "2026-12-15"
+ },
  "0x92f7bf437f874cea8e53ad7dab7221f194bf14eb": {
   "primera_vez": "2026-09-11"
  },
@@ -38354,6 +38684,9 @@
  },
  "0x93082f5624250d60c9d8bbf63fa2892beb14586d": {
   "primera_vez": "2026-11-11"
+ },
+ "0x9309d1ff8f89ada2e7e6e452580886d17be94533": {
+  "primera_vez": "2026-12-15"
  },
  "0x9309fbe6c34f72c4c69a477035ac818fe73e0825": {
   "primera_vez": "2026-10-17"
@@ -38447,6 +38780,9 @@
  },
  "0x93782753eebac76b2ee348ba6033d98ece4d7a9c": {
   "primera_vez": "2026-09-13"
+ },
+ "0x937950c65d4c1ae0c5dc91814838f3a2bcccb6fc": {
+  "primera_vez": "2026-12-15"
  },
  "0x937a2239cf7396feeee6c5133dff1a12c035f92c": {
   "primera_vez": "2026-10-31"
@@ -38853,6 +39189,9 @@
  "0x952349ece9aebb97015888a8ff69303104868e98": {
   "primera_vez": "2026-09-21"
  },
+ "0x95292fb3832745a5c6fdc88070512a574218c74e": {
+  "primera_vez": "2026-12-15"
+ },
  "0x952f011465ca299574011c25293968e15ae8779f": {
   "primera_vez": "2026-09-11"
  },
@@ -39014,6 +39353,9 @@
  },
  "0x95c127ba6f48e9e4b320076e7dbbe4da2b09ae7d": {
   "primera_vez": "2026-11-13"
+ },
+ "0x95c43ba1ca86a73655b6873f00a54509517c2817": {
+  "primera_vez": "2026-12-15"
  },
  "0x95c540eb0cbedb869c522500790c6659add07e79": {
   "primera_vez": "2026-09-11"
@@ -39510,6 +39852,9 @@
  "0x97cdc4dc4036a8bcd10af29797008af639abeba5": {
   "primera_vez": "2026-10-05"
  },
+ "0x97cf01c3a67b4dd9a94c5cd04a6c850b9f7f814c": {
+  "primera_vez": "2026-12-15"
+ },
  "0x97d0d0c702b458fc186b6bbf1f0705b2e9365ade": {
   "primera_vez": "2026-10-18"
  },
@@ -39719,6 +40064,9 @@
  },
  "0x987bc0a482ab2dea3ba7fecedcc3c49280ebdf16": {
   "primera_vez": "2026-10-16"
+ },
+ "0x987c23d05319b89b8b0f5e7a815b9b21069ae040": {
+  "primera_vez": "2026-12-15"
  },
  "0x987c3d52fc87bbdc94c53b4a6f50ea9c7d122a4f": {
   "primera_vez": "2026-09-29"
@@ -39968,6 +40316,9 @@
  },
  "0x9967e4398646c5d7223251a45444425a909855be": {
   "primera_vez": "2026-10-17"
+ },
+ "0x996a7a91a07c3c28272d5bc063a1408d3d8a520d": {
+  "primera_vez": "2026-12-15"
  },
  "0x996fb3ff08f49e19176d5f564a51140168d51a97": {
   "primera_vez": "2026-09-08"
@@ -40656,6 +41007,9 @@
  "0x9c1f6abe290910c6637a9bdf0fde3060cb10d443": {
   "primera_vez": "2026-12-06"
  },
+ "0x9c2365e84236a8f5c6705e7147040fa66b920031": {
+  "primera_vez": "2026-12-15"
+ },
  "0x9c2694984f6831bc81a04cd917a67b03629cb666": {
   "primera_vez": "2026-09-12"
  },
@@ -40742,6 +41096,9 @@
  },
  "0x9c70d39a75f55ef8ae41af10292a1c915e3c4323": {
   "primera_vez": "2026-09-28"
+ },
+ "0x9c756b3e12f0deb5c6a611960e2a5790d805fafe": {
+  "primera_vez": "2026-12-15"
  },
  "0x9c7913dfdbdde571dad12a492230e0e7a532bc8d": {
   "primera_vez": "2026-11-28"
@@ -40847,6 +41204,9 @@
  },
  "0x9cd3d2e14caf163968f12d472054f00c71f3fe38": {
   "primera_vez": "2026-09-23"
+ },
+ "0x9cd49aaee1b685fc32e4bac8f162e14a8064735c": {
+  "primera_vez": "2026-12-15"
  },
  "0x9cd5a22ad854394a8ca7c82ec6a45f8f49e3f213": {
   "primera_vez": "2026-09-08"
@@ -41117,6 +41477,9 @@
  },
  "0x9dc5245ba4ad30eddf543b54be5cbd1c4eff5777": {
   "primera_vez": "2026-09-14"
+ },
+ "0x9dc552a659d48c4479e2231e56a9f93161483ee8": {
+  "primera_vez": "2026-12-15"
  },
  "0x9dc9cd63f096bf070767493f4ea2d5d634b63568": {
   "primera_vez": "2026-10-18"
@@ -41573,6 +41936,9 @@
  },
  "0x9f7caf9fba77b3295c6e63c79d503d4f6ed58f8b": {
   "primera_vez": "2026-09-12"
+ },
+ "0x9f7dc64febb88bcbc68a491a63e2e06dfe07c7cb": {
+  "primera_vez": "2026-12-15"
  },
  "0x9f81892250d08f406e63d7862257e2b6c66c735c": {
   "primera_vez": "2026-10-19"
@@ -42426,6 +42792,9 @@
  "0xa3006d23d0cf7563fae18f6c20504b03f6f8417e": {
   "primera_vez": "2026-10-05"
  },
+ "0xa3120590ce767ee6e418699d66392b9a1c09578b": {
+  "primera_vez": "2026-12-15"
+ },
  "0xa312114b5795dff9b8db50474dd57701aa78ad1e": {
   "primera_vez": "2026-09-08"
  },
@@ -42671,6 +43040,9 @@
  },
  "0xa3fb9fed3fe24baaafcbe783409bedaeff28d0a7": {
   "primera_vez": "2026-10-08"
+ },
+ "0xa3fbb04242a29f4ced5663c4c51c45934dba8a5b": {
+  "primera_vez": "2026-12-15"
  },
  "0xa3fce1c2bc956a60258d704777e7cefa942d0d85": {
   "primera_vez": "2026-09-29"
@@ -43092,6 +43464,9 @@
  "0xa56fbca0a9f14dbc6d313b85843a66f28e6f42a2": {
   "primera_vez": "2026-10-29"
  },
+ "0xa5746bbdae5ef0e9346c029278b3b52028d6c4e3": {
+  "primera_vez": "2026-12-15"
+ },
  "0xa57786e8a6fd9f046b4b8bfd241483e4e5f622d0": {
   "primera_vez": "2026-09-29"
  },
@@ -43112,6 +43487,9 @@
  },
  "0xa57f3408a98fb9b4093436e61c4093aefd2f2980": {
   "primera_vez": "2026-11-18"
+ },
+ "0xa57fce265b868dad973c1fdb2b2cab3bb2d687f4": {
+  "primera_vez": "2026-12-15"
  },
  "0xa581e11b4b6d66eebf7150af5ce061b502a3c6cb": {
   "primera_vez": "2026-11-11"
@@ -43154,6 +43532,9 @@
  },
  "0xa5a2bd6bf11bfeb15395dc9587a06e40f8494b4f": {
   "primera_vez": "2026-11-08"
+ },
+ "0xa5a8ca88d0b20bb859360661cd9db90a5897dab1": {
+  "primera_vez": "2026-12-15"
  },
  "0xa5ad50b1e22de42be76268a815b7ac0ea9ae54b1": {
   "primera_vez": "2026-10-23"
@@ -43613,6 +43994,9 @@
  },
  "0xa748b39f7ff3502fada5be672a8be5516eafe46d": {
   "primera_vez": "2026-10-27"
+ },
+ "0xa74d5c4daf5a13d80516c4c052988e2bdb6dc593": {
+  "primera_vez": "2026-12-15"
  },
  "0xa75bcdd5f86547bf79af2b0ae179c26449f61507": {
   "primera_vez": "2026-11-23"
@@ -44136,6 +44520,9 @@
  "0xa995de8ed84d26a106dfb91342e486c3d9b76813": {
   "primera_vez": "2026-11-26"
  },
+ "0xa99b2875e5e73adfc698cfd4618ae11bc02f4e42": {
+  "primera_vez": "2026-12-15"
+ },
  "0xa99c3a1a544fbeb6cf4898d4bbf620549f01b15e": {
   "primera_vez": "2026-09-13"
  },
@@ -44462,6 +44849,9 @@
  },
  "0xaac817614a5af5c58515d9ab129394138eb2e1a6": {
   "primera_vez": "2026-10-16"
+ },
+ "0xaac934fa8d6af7cac0be48ac19600e450175423b": {
+  "primera_vez": "2026-12-15"
  },
  "0xaac958192260918a9849996f58009512f52fec57": {
   "primera_vez": "2026-11-17"
@@ -45300,6 +45690,9 @@
  "0xae2dcf8c6cb4ca181de36a5bff35ccce139d79d7": {
   "primera_vez": "2026-09-21"
  },
+ "0xae2f81d98bf935ec53ccd6bf22c40c14266a6a80": {
+  "primera_vez": "2026-12-15"
+ },
  "0xae2f8f5a0a1f0788986e03d4cd2eaebf645eaaf5": {
   "primera_vez": "2026-09-07"
  },
@@ -45393,6 +45786,9 @@
  "0xae82f7f2d849e1d80d5e7d7c42ac7af320e88dc9": {
   "primera_vez": "2026-10-21"
  },
+ "0xae87394a151a9b3457f8b8b4be280bb3891f6630": {
+  "primera_vez": "2026-12-15"
+ },
  "0xae88ab4977d3a269a9ba05e61c43d204731415b5": {
   "primera_vez": "2026-11-28"
  },
@@ -45480,6 +45876,9 @@
  "0xaed10975ea0ec74b241ce01a7989e9ab3e11b8c4": {
   "primera_vez": "2026-12-11"
  },
+ "0xaed3585af079ce84888c952d8e1cafc278840e54": {
+  "primera_vez": "2026-12-15"
+ },
  "0xaedd725bbcb760de8b38b1524a0b9ff56967c47a": {
   "primera_vez": "2026-10-27"
  },
@@ -45533,6 +45932,9 @@
  },
  "0xaf0c532f09e586e88a57d5001daa789241020980": {
   "primera_vez": "2026-12-13"
+ },
+ "0xaf0d440835c66bf4aba6c06c790fe16c39af0ed2": {
+  "primera_vez": "2026-12-15"
  },
  "0xaf0f8af6bd1212dbbd73fe3f69f409ab867cb70f": {
   "primera_vez": "2026-09-26"
@@ -46010,6 +46412,9 @@
  },
  "0xb0dca8d7a78d6e4c37134bab5f2ae1d5268fdfb1": {
   "primera_vez": "2026-09-05"
+ },
+ "0xb0dce84d210cfa0cde06949c0e97e51ce2792cfd": {
+  "primera_vez": "2026-12-15"
  },
  "0xb0e5247bc8aedfd02062d544061a7b54fbd45132": {
   "primera_vez": "2026-10-13"
@@ -46923,6 +47328,9 @@
  "0xb46e17c955b5c6000938e1f250f5573443c2a8b6": {
   "primera_vez": "2026-12-11"
  },
+ "0xb476c9ffd44cea78fda0b9436046826436b0a7db": {
+  "primera_vez": "2026-12-15"
+ },
  "0xb47d1b5ca763e2601acbf9defab532383ce35554": {
   "primera_vez": "2026-09-19"
  },
@@ -47334,6 +47742,9 @@
  "0xb616bb94348a5b68eca65e733c0c1204b225d14b": {
   "primera_vez": "2026-09-24"
  },
+ "0xb6178076989e0fdf723a973aad7ecfff2af10dc0": {
+  "primera_vez": "2026-12-15"
+ },
  "0xb61c823767d2c40b816032acd1a864f3d56b5a3c": {
   "primera_vez": "2026-10-09"
  },
@@ -47685,6 +48096,12 @@
  "0xb7405d9e3752fc3d50eb38a5529bc477286fffd6": {
   "primera_vez": "2026-11-25"
  },
+ "0xb745ae1fdcaf3dce73403f3c7da43676c7ddfbdb": {
+  "primera_vez": "2026-12-15"
+ },
+ "0xb747267b02ae05b498944d99d7a5c07d87f38539": {
+  "primera_vez": "2026-12-15"
+ },
  "0xb74a9c1e617d85856bd8625ccda198a6a6776160": {
   "primera_vez": "2026-11-18"
  },
@@ -47693,6 +48110,9 @@
  },
  "0xb74fbe1fe37862f29c692c4928edf3858088fe62": {
   "primera_vez": "2026-09-21"
+ },
+ "0xb75482a5d192de245247dfc47113980db73e257e": {
+  "primera_vez": "2026-12-15"
  },
  "0xb756c89e73c8711a881c009e10f79b1566f80cdb": {
   "primera_vez": "2026-09-16"
@@ -47970,6 +48390,9 @@
  "0xb875019234ee7d5da1e3ac300326a1375d16889e": {
   "primera_vez": "2026-11-10"
  },
+ "0xb8757446a89c26f000ce70627218a613a7d64c42": {
+  "primera_vez": "2026-12-15"
+ },
  "0xb877df08df30c41e41ecd6b21368678aa78b80ba": {
   "primera_vez": "2026-10-28"
  },
@@ -48173,6 +48596,9 @@
  },
  "0xb9218f75f18004e267c79f42ec7a9dfd4ec8689b": {
   "primera_vez": "2026-09-05"
+ },
+ "0xb929476a0fb096a7139fc6c8b628f8a3c9691048": {
+  "primera_vez": "2026-12-15"
  },
  "0xb92cd7afd0cf766a6b2b8343b213481dc43d1ca2": {
   "primera_vez": "2026-10-06"
@@ -49065,6 +49491,9 @@
  "0xbca33f3f28cb2cf73a72ac3313b36ca731b9df74": {
   "primera_vez": "2026-10-28"
  },
+ "0xbca99c0bcca9decd12623a8f633474f64049fa79": {
+  "primera_vez": "2026-12-15"
+ },
  "0xbcaa7938e9019792c8d02d5101cd89ac43ef28c6": {
   "primera_vez": "2026-11-24"
  },
@@ -49124,6 +49553,9 @@
  },
  "0xbce393c9bd040a0b49c0edd83ef53c04149e7c32": {
   "primera_vez": "2026-11-24"
+ },
+ "0xbce71190a84c99fa2dbb4562f922041350780d55": {
+  "primera_vez": "2026-12-15"
  },
  "0xbce9fb742c10fb5aa0b7f843e175a483eb322211": {
   "primera_vez": "2026-11-08"
@@ -51426,6 +51858,9 @@
  "0xc5f3ea21b0ccc1fd109671086691d2e27cab0dab": {
   "primera_vez": "2026-10-28"
  },
+ "0xc5f5d926680d6a993f1749aedac608e05aa5cee8": {
+  "primera_vez": "2026-12-15"
+ },
  "0xc5fca333f1bdc26f0fd28a8f865099c11563d036": {
   "primera_vez": "2026-11-18"
  },
@@ -53202,6 +53637,9 @@
  "0xccec1a1b1c55b8e7f1d0d9d8e64dc68a48d238e2": {
   "primera_vez": "2026-11-21"
  },
+ "0xccefdc44c11a3fe226d39811c350cf468a9e1084": {
+  "primera_vez": "2026-12-15"
+ },
  "0xccf3fff396a14d55d93366f870c007425e9f2a75": {
   "primera_vez": "2026-09-11"
  },
@@ -54459,6 +54897,9 @@
  "0xd1ae4eaf226011f5c8d4fa0ee251aabf8f4921ac": {
   "primera_vez": "2026-11-10"
  },
+ "0xd1b157dbc7f71d460bc3f8f42d965e8e928c2c1d": {
+  "primera_vez": "2026-12-15"
+ },
  "0xd1b20e5e2cc160620bab2706261122d7c170c224": {
   "primera_vez": "2026-09-22"
  },
@@ -54674,6 +55115,9 @@
  },
  "0xd2853750ec90d5475c98e27f3ff86e442e753577": {
   "primera_vez": "2026-12-03"
+ },
+ "0xd287561ef6d7a9c4f16f9f0237c0eec0b1a27fc5": {
+  "primera_vez": "2026-12-15"
  },
  "0xd28812a39d1a681d4736ff09674147c65138e561": {
   "primera_vez": "2026-11-11"
@@ -54981,8 +55425,14 @@
  "0xd3b1b5299cd4d6725617cb485542562bb005a888": {
   "primera_vez": "2026-10-31"
  },
+ "0xd3bb316f3032a60dc2363647164984992dbe1296": {
+  "primera_vez": "2026-12-15"
+ },
  "0xd3bbe70c4cc5d24637aabbb768a626e38a8c9435": {
   "primera_vez": "2026-10-22"
+ },
+ "0xd3bd414bfbb8fa48dd2420709ac641aea47895ed": {
+  "primera_vez": "2026-12-15"
  },
  "0xd3bde9853c78ffb23fbd948d165b2adeaf9fa0cb": {
   "primera_vez": "2026-09-30"
@@ -55229,6 +55679,9 @@
  },
  "0xd4b943ad05d0026ba305eb428d0212d0b8a57423": {
   "primera_vez": "2026-11-14"
+ },
+ "0xd4baf03109db2f94bff456f03396554eb4739efa": {
+  "primera_vez": "2026-12-15"
  },
  "0xd4bb18ef8d1bc1bfadfcc034ca69628b58b42a4c": {
   "primera_vez": "2026-09-08"
@@ -55743,6 +56196,9 @@
  "0xd6c7e836f278dc98dbeebe6093a49112131a163d": {
   "primera_vez": "2026-11-23"
  },
+ "0xd6cc69481635ca21ad7b72116802e5cd3fc4bb63": {
+  "primera_vez": "2026-12-15"
+ },
  "0xd6d46b36d46837a5ebfccd858d02a674782ddf07": {
   "primera_vez": "2026-10-12"
  },
@@ -55757,6 +56213,9 @@
  },
  "0xd6e56265890b76413d1d527eb9b75e334c0c5b42": {
   "primera_vez": "2026-11-21"
+ },
+ "0xd6e89c128abedd74dc44a7cdca145deb6e2c7c2f": {
+  "primera_vez": "2026-12-15"
  },
  "0xd6eaf7b26a3139a1efcc9c20d2d16ca481f85db5": {
   "primera_vez": "2026-10-07"
@@ -56298,6 +56757,9 @@
  "0xd8d8a0a2ff1345781f990ed168d4bd7386a156a3": {
   "primera_vez": "2026-10-05"
  },
+ "0xd8da71595e0bd6e91a502c5ee78723115fbf76ba": {
+  "primera_vez": "2026-12-15"
+ },
  "0xd8dc49fa7e48c4e5b2e61d6a4ce84a0d0463d2b7": {
   "primera_vez": "2026-10-07"
  },
@@ -56472,6 +56934,9 @@
  "0xd966f889810b78f67b9e402f65d4b68f3700bcea": {
   "primera_vez": "2026-11-19"
  },
+ "0xd967d9f09b223d935bc8db7f48e382bb7eff5466": {
+  "primera_vez": "2026-12-15"
+ },
  "0xd968ad4f815b54cfb4eff565a73b3fbd5c16394f": {
   "primera_vez": "2026-09-20"
  },
@@ -56543,6 +57008,9 @@
  },
  "0xd9b11bdd4e559fc14fc0caefb3b59d243b81e14e": {
   "primera_vez": "2026-09-05"
+ },
+ "0xd9b1a2383be351f2c670f134f15de881a61fabd8": {
+  "primera_vez": "2026-12-15"
  },
  "0xd9b664842b95e5dae3f1e510f67b4aabc9b7e41e": {
   "primera_vez": "2026-11-19"
@@ -56645,6 +57113,9 @@
  },
  "0xda14ab1f015f8459fff25fa5b20b83d24e667c13": {
   "primera_vez": "2026-10-13"
+ },
+ "0xda18bd0053319be35be0e08b35bd11b64fcac35c": {
+  "primera_vez": "2026-12-15"
  },
  "0xda207587f26655fa7427c585a0fc90cda87c681e": {
   "primera_vez": "2026-09-07"
@@ -57126,6 +57597,9 @@
  "0xdc192354397ac86e6da136ff3e49c159f9e2d061": {
   "primera_vez": "2026-11-23"
  },
+ "0xdc1b47aa57b103cf72b52a599c947107108dd638": {
+  "primera_vez": "2026-12-15"
+ },
  "0xdc1be90387344c9f5f6c669f179d7b59561e6704": {
   "primera_vez": "2026-10-27"
  },
@@ -57524,6 +57998,9 @@
  },
  "0xdd860c7477ae905eea5d2b8b9a2e5b66ff1a75af": {
   "primera_vez": "2026-09-26"
+ },
+ "0xdd8eb7da8ea65f808b455ef6442375a4dd49e77f": {
+  "primera_vez": "2026-12-15"
  },
  "0xdd90f8b8b6779ba48059796100c8b3e7f7fc88f9": {
   "primera_vez": "2026-09-16"
@@ -58110,6 +58587,9 @@
  "0xdfdf9ca47cf5cd9e5f3fa1ad24ebe79f196d5e24": {
   "primera_vez": "2026-10-19"
  },
+ "0xdfe2784121c1994937e3a62bf67ac1371722e077": {
+  "primera_vez": "2026-12-15"
+ },
  "0xdfe2cb5386a5c5bf65d4704877bd5d92147be285": {
   "primera_vez": "2026-10-15"
  },
@@ -58488,6 +58968,9 @@
  "0xe14fcbd483aab06aa3ea0f246090858bfc9d64a8": {
   "primera_vez": "2026-10-19"
  },
+ "0xe154b9e1c31c797e43c3f2f48f5637d14a082297": {
+  "primera_vez": "2026-12-15"
+ },
  "0xe1562dbfc5fce285350be79fd7190cf2ab8ec837": {
   "primera_vez": "2026-11-30"
  },
@@ -58514,6 +58997,9 @@
  },
  "0xe166c4b66041d138590ebc7fb979ff255e7b88ed": {
   "primera_vez": "2026-09-05"
+ },
+ "0xe1689dcd6e7e6e6fd41340cf075a68eb956b01f8": {
+  "primera_vez": "2026-12-15"
  },
  "0xe1690f5153ad0bbc683964aa81645c49b3cf6567": {
   "primera_vez": "2026-10-27"
@@ -59250,6 +59736,9 @@
  "0xe43456b19c8436994d4365f47056abef41be4f8d": {
   "primera_vez": "2026-09-05"
  },
+ "0xe438eafc5c5eea4920719be9b8915078f29e8bd8": {
+  "primera_vez": "2026-12-15"
+ },
  "0xe44021fe5c92bfa398674e5ee1bd34b487ad6481": {
   "primera_vez": "2026-11-04"
  },
@@ -59264,6 +59753,9 @@
  },
  "0xe44ba7a2df1937f2af9762cd806acd3f74a73bea": {
   "primera_vez": "2026-09-05"
+ },
+ "0xe44d44c4e3c12f0611db7c083f70819640baf2d6": {
+  "primera_vez": "2026-12-15"
  },
  "0xe450209a4f3838077abedb7ff0547e07dd1a40ad": {
   "primera_vez": "2026-12-08"
@@ -59519,6 +60011,9 @@
  },
  "0xe55ab92695f61ba0a19506b478c24e7c9e30d1fa": {
   "primera_vez": "2026-11-13"
+ },
+ "0xe55c0c1d77eb3da86ae59f620865002828746e23": {
+  "primera_vez": "2026-12-15"
  },
  "0xe55f13dec314d2de66613d67db6d939c4ee860d6": {
   "primera_vez": "2026-09-28"
@@ -60240,6 +60735,9 @@
  "0xe7e6a8d9cb21df40bd7fb01d28fb4a79f44e1a0f": {
   "primera_vez": "2026-11-05"
  },
+ "0xe7e85aa40432ea86d224f66aa06014ca264bc7c6": {
+  "primera_vez": "2026-12-15"
+ },
  "0xe7e95736500d087cc806abbce587995a20cb22d2": {
   "primera_vez": "2026-09-19"
  },
@@ -60293,6 +60791,9 @@
  },
  "0xe8109c3eb9dc5119b4059037032c927fcf4a4541": {
   "primera_vez": "2026-11-15"
+ },
+ "0xe813cc7d41c1dd034562fb631423560aff5a7735": {
+  "primera_vez": "2026-12-15"
  },
  "0xe8145d1f85ea5d43b0fd23dfa95367161ca58802": {
   "primera_vez": "2026-09-23"
@@ -60512,6 +61013,9 @@
  },
  "0xe8e07f094ad310df2af5d73a3920ca25873b2cf9": {
   "primera_vez": "2026-09-26"
+ },
+ "0xe8ea5c8e15e6dc92cac8daf5ffc8a31e3c56ecd5": {
+  "primera_vez": "2026-12-15"
  },
  "0xe8ebf66035aa7bcbef9738cfac2c358b7ca0d540": {
   "primera_vez": "2026-09-06"
@@ -60738,6 +61242,9 @@
  "0xe9c8d9798661c2c86589fea6272f746ad9d3a0b9": {
   "primera_vez": "2026-12-03"
  },
+ "0xe9cbfb72a32e8242c317fc86b04dc3ca95813370": {
+  "primera_vez": "2026-12-15"
+ },
  "0xe9cff540eddab454427a7f34b1d0f6ee684f6fb7": {
   "primera_vez": "2026-09-10"
  },
@@ -60894,6 +61401,9 @@
  "0xea7410e309b2d18c6a479b5ecf28015eee1d9a67": {
   "primera_vez": "2026-10-10"
  },
+ "0xea7809109a9c4499fb9c34b0e0b83c623b2bbd62": {
+  "primera_vez": "2026-12-15"
+ },
  "0xea78e7802e79ab6bf7a1e66c19adc7c3f6049531": {
   "primera_vez": "2026-10-08"
  },
@@ -60971,6 +61481,9 @@
  },
  "0xeabc41b156a9d345c8325f278c75d88f6cca0161": {
   "primera_vez": "2026-11-05"
+ },
+ "0xeabfeb9757116fca34e2e5aa8f0ee87907f725df": {
+  "primera_vez": "2026-12-15"
  },
  "0xeac1c65de05acb717cf98c28933e93ae7645ca07": {
   "primera_vez": "2026-09-11"
@@ -61407,6 +61920,9 @@
  "0xec92d328143cf0e7bb6249e1152c58edf451d4dd": {
   "primera_vez": "2026-11-24"
  },
+ "0xec938c0e8a2f73dfecb5076cd6a3aa72e906fc5b": {
+  "primera_vez": "2026-12-15"
+ },
  "0xec93a0c500cdebf138822667d978c81247ba2263": {
   "primera_vez": "2026-11-27"
  },
@@ -61476,6 +61992,9 @@
  "0xeced63459944cff28c4f12cb32680ae44eeb1048": {
   "primera_vez": "2026-10-10"
  },
+ "0xecf0d91bee588abee614097cf8c50e53edb32322": {
+  "primera_vez": "2026-12-15"
+ },
  "0xecf1dfc454507d61fada13f7df4b044ea187bc1f": {
   "primera_vez": "2026-09-18"
  },
@@ -61518,6 +62037,9 @@
  "0xed02ee0efaf4e8c5ee512ac34996a5ed6b8608dd": {
   "primera_vez": "2026-10-15"
  },
+ "0xed04715fc4eeec0e021ee379f33eaf0893398c8c": {
+  "primera_vez": "2026-12-15"
+ },
  "0xed05f176abe5fb80aaf6260e2c26623e3fa71467": {
   "primera_vez": "2026-12-10"
  },
@@ -61547,6 +62069,9 @@
  },
  "0xed3c6bdb0291f990138cb8f2576776b5de29a5e7": {
   "primera_vez": "2026-09-18"
+ },
+ "0xed447d8e1d4b2b9f0c748a9501f2164c2d687798": {
+  "primera_vez": "2026-12-15"
  },
  "0xed454eb62c13a08dc999f29fe91e9623364229f6": {
   "primera_vez": "2026-10-03"
@@ -62103,6 +62628,9 @@
  "0xef7ca1046cfb0b8bdbb5b4bf2ed57959268e0067": {
   "primera_vez": "2026-11-28"
  },
+ "0xef7d1df44b49651da3172558f3271fa81d5838d3": {
+  "primera_vez": "2026-12-15"
+ },
  "0xef807ba4cc6f11d8b355c3579dcbd7cce10b0185": {
   "primera_vez": "2026-11-25"
  },
@@ -62207,6 +62735,9 @@
  },
  "0xefe4c06b6d310978bead596e1798a4fc1d9d194b": {
   "primera_vez": "2026-09-08"
+ },
+ "0xefe8ae687f8b39f67db81dbe64a20b1675e7eb9a": {
+  "primera_vez": "2026-12-15"
  },
  "0xefe9191c805e31732b64d52d74e75b08f7624261": {
   "primera_vez": "2026-11-29"
@@ -62331,8 +62862,14 @@
  "0xf06df3709f55883210be6d3bff7e568510c5c252": {
   "primera_vez": "2026-10-11"
  },
+ "0xf06f624021acdd11d75e3d8fd6db391f41104dc9": {
+  "primera_vez": "2026-12-15"
+ },
  "0xf0760e9d5a621299474c41c42f9c31ac6e02741a": {
   "primera_vez": "2026-11-15"
+ },
+ "0xf0780005a377ac4d1df99e11ce130a96a806b0ca": {
+  "primera_vez": "2026-12-15"
  },
  "0xf08260ca3fae0f1e20c0433c3ce418553c43fdfe": {
   "primera_vez": "2026-11-10"
@@ -62721,6 +63258,9 @@
  "0xf203ee18159d2362ae93e590b1a9e533a15a3f66": {
   "primera_vez": "2026-09-05"
  },
+ "0xf20454f07201ab2d1304ffcd9680eab36376ee50": {
+  "primera_vez": "2026-12-15"
+ },
  "0xf206eca70396a5d9989509630a0b6b1dbba529f9": {
   "primera_vez": "2026-09-30"
  },
@@ -62783,6 +63323,9 @@
  },
  "0xf25c5f1149c7875d557fe18f508cfc4c5dbba4a4": {
   "primera_vez": "2026-10-06"
+ },
+ "0xf25c6b954e30fa5009f78e37bebd0e6d65802dc9": {
+  "primera_vez": "2026-12-15"
  },
  "0xf25dc84eb7b0dda1ab38add01b5281ae6a6e4ddc": {
   "primera_vez": "2026-10-31"
@@ -63292,6 +63835,9 @@
  "0xf43e8548ee52a23ac2fe8a72d113d110d6b5bf07": {
   "primera_vez": "2026-09-10"
  },
+ "0xf43f56076ed0028e135308704bb10b6a343ccc7b": {
+  "primera_vez": "2026-12-15"
+ },
  "0xf4418f7f0a8086496ac21187bb5b2068d7132c3e": {
   "primera_vez": "2026-10-24"
  },
@@ -63687,6 +64233,9 @@
  },
  "0xf5a45542988b60470dc8abb513c8bf4c43294747": {
   "primera_vez": "2026-12-13"
+ },
+ "0xf5a9984902e4a4482a55ae6105eeb9e0ceacb5d0": {
+  "primera_vez": "2026-12-15"
  },
  "0xf5abae19b4a990b0ee06b0363c5072b4261ba870": {
   "primera_vez": "2026-09-07"
@@ -64089,6 +64638,9 @@
  },
  "0xf74130b1cebc9251e8edce36b657762e478c7517": {
   "primera_vez": "2026-10-15"
+ },
+ "0xf7437202c2f044279a626194a0c488e70a37e1fd": {
+  "primera_vez": "2026-12-15"
  },
  "0xf744ac8284fbb6d9c6106404cb1f2c45d29f1a4f": {
   "primera_vez": "2026-11-30"
@@ -64720,6 +65272,9 @@
  "0xf94d90bb71d0321067fd7c6201044e3265943b29": {
   "primera_vez": "2026-10-16"
  },
+ "0xf94fb3768d258b40018ac03afccd7fa6317c7eeb": {
+  "primera_vez": "2026-12-15"
+ },
  "0xf9553e8c2d5cb111be3a9c44dde53fa5713289e7": {
   "primera_vez": "2026-10-22"
  },
@@ -65296,6 +65851,9 @@
  "0xfb791e97f2997287b6adaa374d7b9a7759a676e9": {
   "primera_vez": "2026-12-05"
  },
+ "0xfb7eb0ab60a3865ecc7f65c73e4002fb1bd723c8": {
+  "primera_vez": "2026-12-15"
+ },
  "0xfb7fe153d326bd57fd8e7837831018a80f933024": {
   "primera_vez": "2026-09-22"
  },
@@ -65379,6 +65937,9 @@
  },
  "0xfbc48a2802a41e39289fb7d23f468c85762fca5b": {
   "primera_vez": "2026-10-15"
+ },
+ "0xfbc4a1fd2448caefde565189b235ae36c0ee5e2f": {
+  "primera_vez": "2026-12-15"
  },
  "0xfbc6dc1ecfb14b10d50679572f04415105246441": {
   "primera_vez": "2026-11-04"
@@ -65776,6 +66337,9 @@
  "0xfd066bf1f3fb650467c28af20894610c4d4798ac": {
   "primera_vez": "2026-09-09"
  },
+ "0xfd072515e61fe3f6f0cf181ee324fff6d069dcf6": {
+  "primera_vez": "2026-12-15"
+ },
  "0xfd0ec3c0920147d63732c5b3831d6aefa3f9a7c8": {
   "primera_vez": "2026-11-10"
  },
@@ -66121,6 +66685,9 @@
  "0xfe72c242af1a4ca8114c6a170ba4a823785241ce": {
   "primera_vez": "2026-09-11"
  },
+ "0xfe73d09205471c0fc78bb87045dfdbb0b39cfe83": {
+  "primera_vez": "2026-12-15"
+ },
  "0xfe77afb9a78edc46a7a0d7e3f046cd01777a6c5c": {
   "primera_vez": "2026-09-09"
  },
@@ -66240,6 +66807,9 @@
  },
  "0xfef6b6323ca488eea4a20781e6956cc4fc5d1a31": {
   "primera_vez": "2026-11-20"
+ },
+ "0xfefb7d48053bad143eff1e8385bad7a7d0d7580c": {
+  "primera_vez": "2026-12-15"
  },
  "0xfefe6e0defb465cea489ab68e9672e863a395b4e": {
   "primera_vez": "2026-12-05"
@@ -66387,6 +66957,9 @@
  },
  "0xff8ab29591f26c177e459308373e5e1b171c40a8": {
   "primera_vez": "2026-10-22"
+ },
+ "0xff8cdcd429e63674c241fc4c5a4fb8b992600480": {
+  "primera_vez": "2026-12-15"
  },
  "0xff8f71802d0e345fcf9ce55098b7439ab65c52e4": {
   "primera_vez": "2026-10-02"
